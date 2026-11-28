@@ -1,6 +1,6 @@
 A_Resource_Whose_Name = sy.m11.d29_gr_GR_cog
 
-syMA.commemoration01.text = "Τῇ ΚΘʹ τοῦ αὐτοῦ μηνὸς μνήμη τῆς ἀθλήσεως τοῦ ἁγίου Μάρτυρος Παραμόνου, καὶ τῶν ἁγίων τριακοσίων ἑβδομήκοντα συμμπαρτύρων αὐτοῦ."
+syMA.commemoration01.text = "Τῇ ΚΘʹ τοῦ αὐτοῦ μηνὸς μνήμη τῆς ἀθλήσεως τοῦ ἁγίου Μάρτυρος Παραμόνου, καὶ τῶν ἁγίων τριακοσίων ἑβδομήκοντα συμμαρτύρων αὐτοῦ."
 syMA.commemoration01.couplet1.title = titles_gr_GR_cog.ti.Verses
 syMA.commemoration01.couplet1.verse1 = "Ὁ Παράμονος νύττεταί σοι, Χριστέ μου·"
 syMA.commemoration01.couplet1.verse2 = "Γνοὺς γὰρ Θεὸν μόνον σε, σοὶ θνῄσκει μόνῳ."
