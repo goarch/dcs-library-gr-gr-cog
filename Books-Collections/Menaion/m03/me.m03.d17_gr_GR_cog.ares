@@ -359,7 +359,7 @@ meMA.Exaposteilarion1.mode = miscellanea_gr_GR_cog.misc.Mode3
 meMA.Exaposteilarion1.greekmelody = he.a.m3_gr_GR_cog.heAU.OOuranonToisAstrois.greekname
 meMA.Exaposteilarion1.melody = he.a.m3_gr_GR_cog.heAU.OOuranonToisAstrois.name
 meMA.Exaposteilarion1.incipit = "Ὦ θαῦμα! πῶς ἐν πυλῶσι…"
-meMA.Exaposteilarion1.text = "Ὦ θαῦμα! πῶς ἐν πυλῶσι, τῶν γεννητόρων χρονίως, ὥς τις ἀδάμας ὑπέστης, φύσεως βίᾳ μὴ καμφθείς, Γονέων τε καὶ συζύγου, Ἀλέξιε πικροῖς θρήνοις."
+meMA.Exaposteilarion1.text = "Ὦ θαῦμα! πῶς ἐν πυλῶσι, τῶν γεννητόρων χρονίως, ὥς τις ἀδάμας ὑπέστης, φύσεως βίᾳ μὴ καμφθείς, Γονέων τε καὶ Συζύγου, Ἀλέξιε πικροῖς θρήνοις."
 
 //added Theotokion:
 meMA.ExapTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode3
