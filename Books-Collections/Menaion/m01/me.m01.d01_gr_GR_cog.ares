@@ -218,21 +218,21 @@ meMA.Ode1C11.ode = miscellanea_gr_GR_cog.misc.Ode1
 meMA.Ode1C11.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode1C11.greekmelody = he.h.m2_gr_GR_cog.heHE.DefteLaoi.greekname
 meMA.Ode1C11.melody = he.h.m2_gr_GR_cog.heHE.DefteLaoi.name
-meMA.Ode1C11.incipit = "Ἡ ὀγδόας, φέρουσα τύπον τοῦ…"
-meMA.Ode1C11.text = "Ἡ ὀγδόας, φέρουσα τύπον τοῦ μέλλοντος, τῇ σῇ Χριστὲ λαμπρύνεται, καὶ ἁγιάζεται, ἑκουσίῳ πτωχείᾳ· ἐν ταύτῃ γὰρ νομίμως, περιετμήθης σαρκί."
+meMA.Ode1C11.incipit = "Ἡ ὀγδοάς, φέρουσα τύπον τοῦ…"
+meMA.Ode1C11.text = "Ἡ ὀγδοάς, φέρουσα τύπον τοῦ μέλλοντος, τῇ σῇ Χριστὲ λαμπρύνεται, καὶ ἁγιάζεται, ἑκουσίῳ πτωχείᾳ· ἐν ταύτῃ γὰρ νομίμως, περιετμήθης σαρκί."
 
 meMA.Ode1C12.ode = miscellanea_gr_GR_cog.misc.Ode1
 meMA.Ode1C12.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode1C12.melody = he.h.m2_gr_GR_cog.heHE.DefteLaoi.name
 meMA.Ode1C12.incipit = "Περιτομήν, δέχεται τῇ ὀγδοάδι Χριστός…"
-meMA.Ode1C12.text = "Περιτομήν, δέχεται τῇ ὀγδοάδι Χριστός, τῆς ἑαυτοῦ γεννήσεως· καὶ ταύτης σήμερον, τὴν σκιὰν καταστέλλει, τὸ φῶς ἑξανατέλλων, τῆς νέας χάριτος."
+meMA.Ode1C12.text = "Περιτομήν, δέχεται τῇ ὀγδοάδι Χριστός, τῆς ἑαυτοῦ γεννήσεως· καὶ ταύτης σήμερον, τὴν σκιὰν καταστέλλει, τὸ φῶς ἐξανατέλλων, τῆς νέας χάριτος."
 
 meMA.Ode1C21.ode = miscellanea_gr_GR_cog.misc.Ode1
 meMA.Ode1C21.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode1C21.greekmelody = he.h.m2_gr_GR_cog.heHE.DefteLaoi.greekname
 meMA.Ode1C21.melody = he.h.m2_gr_GR_cog.heHE.DefteLaoi.name
 meMA.Ode1C21.incipit = "Σοῦ τὴν φωνήν, ἔδει παρεῖναι…"
-meMA.Ode1C21.text = "Σοῦ τὴν φωνήν, ἔδει παρεῖναι Βασίλειε, τοῖς ἐγχειρεῖν ἐθέλουσι, τοῖς ἐγκωμίοις σου, ἀλλὰ Πάτερ συγγνώμων, γενόμενος τὴν χάριν, νέμοις ἀφθόνως ἡμῖν."
+meMA.Ode1C21.text = "Σοῦ τὴν φωνήν, ἔδει παρεῖναι Βασίλειε, τοῖς ἐγχειρεῖν ἐθέλουσι, τοῖς ἐγκωμίοις σου· ἀλλὰ πάτερ συγγνώμων, γενόμενος τὴν χάριν, νέμοις ἀφθόνως ἡμῖν."
 
 meMA.Ode1C22.ode = miscellanea_gr_GR_cog.misc.Ode1
 meMA.Ode1C22.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -250,19 +250,19 @@ meMA.Ode1C24.ode = miscellanea_gr_GR_cog.misc.Ode1
 meMA.Ode1C24.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode1C24.melody = he.h.m2_gr_GR_cog.heHE.DefteLaoi.name
 meMA.Ode1C24.incipit = "Τὰ τῆς ψυχῆς, πάθη χρησίμως…"
-meMA.Ode1C24.text = "Τὰ τῆς ψυχῆς, πάθη χρησίμως Βασίλειε, ἅμα δὲ καὶ τοῦ σώματος, ἐν τῷ τοῦ Πνεύματος, περιέτεμες ξίφει· σαυτὸν δέ, τῷ Δεσπότῃ, θῦμα προσήνεγκας."
+meMA.Ode1C24.text = "Τὰ τῆς ψυχῆς, πάθη χρησίμως Βασίλειε, ἅμα δὲ καὶ τοῦ σώματος, ἐν τῷ τοῦ Πνεύματος, περιέτεμες ξίφει· σαυτὸν δὲ τῷ Δεσπότῃ, θῦμα προσήνεγκας."
 
 meMA.Ode1C25.ode = miscellanea_gr_GR_cog.misc.Ode1
 meMA.Ode1C25.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode1C25.melody = he.h.m2_gr_GR_cog.heHE.DefteLaoi.name
 meMA.Ode1C25.incipit = "Σὺ γεγονώς, μύστης ἀῤῥήτων Βασίλειε…"
-meMA.Ode1C25.text = "Σὺ γεγονώς, μύστης ἀῤῥήτων Βασίλειε, τό του Χριστοῦ βασίλειον, ἐμυσταγώγησας, Ἱεράτευμα Πάτερ, σαφῶς τὸ τῆς Τριάδος, φῶς ἀπαστράψας ἡμῖν."
+meMA.Ode1C25.text = "Σὺ γεγονώς, μύστης ἀῤῥήτων Βασίλειε, τὸ τοῦ Χριστοῦ βασίλειον, ἐμυσταγώγησας, ἱεράτευμα Πάτερ, σαφῶς τὸ τῆς Τριάδος, φῶς ἀπαστράψας ἡμῖν."
 
 meMA.Ode1C2T.ode = miscellanea_gr_GR_cog.misc.Ode1
 meMA.Ode1C2T.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode1C2T.melody = he.h.m2_gr_GR_cog.heHE.DefteLaoi.name
 meMA.Ode1C2T.incipit = "Τίς ἐξειπεῖν, σοῦ κατ’ ἀξίαν…"
-meMA.Ode1C2T.text = "Τίς ἐξειπεῖν, σοῦ κατ’ ἀξίαν δυνήσεται, τὴν ὑπὲρ λόγον σύλληψιν; Θεὸν γὰρ τέτοκας, ἐν σαρκὶ Παναγία, ἡμῖν ἐπιφανέντα Σωτῆρα πάντων ἡμῶν."
+meMA.Ode1C2T.text = "Τίς ἐξειπεῖν, σοῦ κατ’ ἀξίαν δυνήσεται, τὴν ὑπὲρ λόγον σύλληψιν; Θεὸν γὰρ τέτοκας, ἐν σαρκὶ Παναγία, ἡμῖν ἐπιφανέντα, Σωτῆρα πάντων ἡμῶν."
 
 meMA.Ode3C1H.ode = miscellanea_gr_GR_cog.misc.Ode3
 meMA.Ode3C1H.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -275,14 +275,14 @@ meMA.Ode3C11.ode = miscellanea_gr_GR_cog.misc.Ode3
 meMA.Ode3C11.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode3C11.greekmelody = he.h.m2_gr_GR_cog.heHE.StereosonImasEnSoiKyrie.greekname
 meMA.Ode3C11.melody = he.h.m2_gr_GR_cog.heHE.StereosonImasEnSoiKyrie.name
-meMA.Ode3C11.incipit = "Ὁ λόγος σαρκωθεὶς ὁ ὑπερούσιος…"
-meMA.Ode3C11.text = "Ὁ λόγος σαρκωθεὶς ὁ ὑπερούσιος, εἰς λῆξιν τοῦ Νόμου περιετμήθη, ἀπαρχὰς δὲ θείας χάριτος, καὶ ζωῆς ἀκηράτου ἡμῖν δέδωκε."
+meMA.Ode3C11.incipit = "Ὁ Λόγος σαρκωθεὶς ὁ ὑπερούσιος…"
+meMA.Ode3C11.text = "Ὁ Λόγος σαρκωθεὶς ὁ ὑπερούσιος, εἰς λῆξιν τοῦ Νόμου περιετμήθη· ἀπαρχὰς δὲ θείας χάριτος, καὶ ζωῆς ἀκηράτου ἡμῖν δέδωκεν."
 
 meMA.Ode3C12.ode = miscellanea_gr_GR_cog.misc.Ode3
 meMA.Ode3C12.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode3C12.melody = he.h.m2_gr_GR_cog.heHE.StereosonImasEnSoiKyrie.name
 meMA.Ode3C12.incipit = "Τοῦ Νόμου πληρωτὴς ὡς οὐκ…"
-meMA.Ode3C12.text = "Τοῦ Νόμου πληρωτὴς ὡς οὐκ ἀντίθεος, ὑπάρχων Χριστὸς σεσαρκωμένος, ἀνεδείχθη καὶ ἠξίωσεν, ἑκὼν περιτμηθῆναι ὀκταήμερος."
+meMA.Ode3C12.text = "Τοῦ Νόμου πληρωτὴς ὡς οὐκ ἀντίθεος, ὑπάρχων Χριστὸς ὁ σεσαρκωμένος, ἀνεδείχθη καὶ ἠξίωσεν, ἑκὼν περιτμηθῆναι ὀκταήμερος."
 
 meMA.Ode3C21.ode = miscellanea_gr_GR_cog.misc.Ode3
 meMA.Ode3C21.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -295,7 +295,7 @@ meMA.Ode3C22.ode = miscellanea_gr_GR_cog.misc.Ode3
 meMA.Ode3C22.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode3C22.melody = he.h.m2_gr_GR_cog.heHE.StereosonImasEnSoiKyrie.name
 meMA.Ode3C22.incipit = "Τῷ φόβῳ τοῦ Κυρίου στοιχειούμενος…"
-meMA.Ode3C22.text = "Τῷ φόβῳ τοῦ Κυρίου στοιχειούμενος· ἀρχὴ γὰρ σοφίας, οὗτος ὑπάρχει, τῇ φιλίᾳ τῆς ἀμείνονος, ἐπτερώθης σοφίας ὦ Βασίλειε."
+meMA.Ode3C22.text = "Τῷ φόβῳ τοῦ Κυρίου στοιχειούμενος· ἀρχὴ γὰρ σοφίας, οὗτος ὑπάρχει· τῇ φιλίᾳ τῆς ἀμείνονος, ἐπτερώθης σοφίας ὦ Βασίλειε."
 
 meMA.Ode3C23.ode = miscellanea_gr_GR_cog.misc.Ode3
 meMA.Ode3C23.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -313,25 +313,25 @@ meMA.Ode3C2T.ode = miscellanea_gr_GR_cog.misc.Ode3
 meMA.Ode3C2T.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode3C2T.melody = he.h.m2_gr_GR_cog.heHE.StereosonImasEnSoiKyrie.name
 meMA.Ode3C2T.incipit = "Ἀσπόρως ἐν γαστρὶ Θεὸν συνέλαβες…"
-meMA.Ode3C2T.text = "Ἀσπόρως ἐν γαστρὶ Θεὸν συνέλαβες, καὶ τίκτεις ἀφράστως σεσαρκωμένον, εἰς ὃν βλέπειν οὐ τολμῶσιν Ἁγνή, οὐρανῶν αἱ Δυνάμεις Ἀειπάρθενε."
+meMA.Ode3C2T.text = "Ἀσπόρως ἐν γαστρὶ Θεὸν συνέλαβες, καὶ τίκτεις ἀφράστως σεσαρκωμένον, εἰς ὃν βλέπειν οὐ τολμῶσιν Ἁγνή, οὐρανῶν αἱ Δυνάμεις ἀειπάρθενε."
 
 meMA.Ode3Kathisma1.mode = miscellanea_gr_GR_cog.misc.Mode8
 meMA.Ode3Kathisma1.greekmelody = he.a.m8_gr_GR_cog.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma1.melody = he.a.m8_gr_GR_cog.heAU.TinSofianKaiLogon.name
 meMA.Ode3Kathisma1.incipit = "Ἑξανοίξας τὸ στόμα λόγῳ Θεοῦ…"
-meMA.Ode3Kathisma1.text = "Ἑξανοίξας τὸ στόμα λόγῳ Θεοῦ, ἐξηρεύξω σοφίαν κήρυξ φωτός, καὶ φρόνημα ἔνθεον, τῇ οἰκουμένῃ κατέσπειρας· τῶν γὰρ Πατέρων ὄντως, κυρώσας τὰ δόγματα, κατὰ Παῦλον ὤφθης, τῆς πίστεως πρόμαχος· ὅθεν καὶ Ἀγγέλων, συμπολίτης ὑπάρχεις, καὶ τούτων συνόμιλος, ἀνεδείχθης μακάριε, Θεοφάντορ Βασίλειε, πρέσβευε Χριστῷ τῷ Θεῷ, τῶν πταισμάτων ἄφεσιν δωρήσασθαι, τοῖς ἑορτάζουσι πόθῳ, τὴν ἁγίαν μνήμην σου."
+meMA.Ode3Kathisma1.text = "Ἑξανοίξας τὸ στόμα λόγῳ Θεοῦ, ἐξηρεύξω σοφίαν κήρυξ φωτός, καὶ φρόνημα ἔνθεον, τῇ οἰκουμένῃ κατέσπειρας· τῶν γὰρ πατέρων ὄντως, κυρώσας τὰ δόγματα, κατὰ Παῦλον ὤφθης, τῆς πίστεως πρόμαχος· ὅθεν καὶ Ἀγγέλων, συμπολίτης ὑπάρχεις, καὶ τούτων συνόμιλος, ἀνεδείχθης μακάριε. Θεοφάντορ Βασίλειε, πρέσβευε Χριστῷ τῷ Θεῷ, τῶν πταισμάτων ἄφεσιν δωρήσασθαι, τοῖς ἑορτάζουσι πόθῳ, τὴν ἁγίαν μνήμην σου."
 
 meMA.Ode3Kathisma2.mode = miscellanea_gr_GR_cog.misc.Mode3
 meMA.Ode3Kathisma2.greekmelody = he.a.m3_gr_GR_cog.heAU.TheiasPisteos.greekname
 meMA.Ode3Kathisma2.melody = he.a.m3_gr_GR_cog.heAU.TheiasPisteos.name
 meMA.Ode3Kathisma2.incipit = "Πᾶσαν ἤρδευσας τὴν οἰκουμένην…"
-meMA.Ode3Kathisma2.text = "Πᾶσαν ἤρδευσας τὴν οἰκουμένην, ὥσπερ ὕδασι ταῖς διδαχαῖς σου, τῆς εὐσεβείας ἐνσπείρας τὰ δόγματα· ἡ τῆς ζωῆς γὰρ πηγὴ ὁ Χριστὸς ἐν σοί, ἐπανεπαύσατο ὄντως Βασίλειε, ὃν ἱκέτευε, ὡς παῤῥησίαν κεκτημένος θεόπνευστε, δωρήσασθαι ἡμῖν τὸ μέγα ἔλεος."
+meMA.Ode3Kathisma2.text = "Πᾶσαν ἤρδευσας τὴν οἰκουμένην, ὥσπερ ὕδασι ταῖς διδαχαῖς σου, τῆς εὐσεβείας ἐνσπείρας τὰ δόγματα· ἡ τῆς ζωῆς γὰρ πηγὴ ὁ Χριστὸς ἐν σοί, ἐπανεπαύσατο ὄντως Βασίλειε· ὃν ἱκέτευε, ὡς παῤῥησίαν κεκτημένος θεόπνευστε, δωρήσασθαι ἡμῖν τὸ μέγα ἔλεος."
 
 meMA.Ode3Kathisma3.mode = miscellanea_gr_GR_cog.misc.Mode3
 meMA.Ode3Kathisma3.greekmelody = he.a.m3_gr_GR_cog.heAU.IParthenosSimeron.greekname
 meMA.Ode3Kathisma3.melody = he.a.m3_gr_GR_cog.heAU.IParthenosSimeron.name
 meMA.Ode3Kathisma3.incipit = "Ὁ τῶν ὅλων Κύριος…"
-meMA.Ode3Kathisma3.text = "Ὁ τῶν ὅλων Κύριος, περιτομὴν ὑπομένει, καὶ βροτῶν τὰ πταίσματα, ὡς ἀγαθὸς περιτέμνει δίδωσι τὴν σωτηρίαν σήμερον κόσμῳ χαίρει δὲ ἐν τοῖς ὑψίστοις καὶ ὁ του Κτίστου, Ἱεράρχης καὶ φωσφόρος, ὁ θεῖος μύστης Χριστοῦ Βασίλειος."
+meMA.Ode3Kathisma3.text = "Ὁ τῶν ὅλων Κύριος, Περιτομὴν ὑπομένει, καὶ βροτῶν τὰ πταίσματα, ὡς ἀγαθὸς περιτέμνει· δίδωσι τὴν σωτηρίαν, σήμερον κόσμῳ, χαίρει δὲ ἐν τοῖς ὑψίστοις, καὶ ὁ τοῦ Κτίστου, ἱεράρχης καὶ φωσφόρος, ὁ θεῖος μύστης Χριστοῦ Βασίλειος."
 
 meMA.Ode4C1H.ode = miscellanea_gr_GR_cog.misc.Ode4
 meMA.Ode4C1H.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -344,21 +344,21 @@ meMA.Ode4C11.ode = miscellanea_gr_GR_cog.misc.Ode4
 meMA.Ode4C11.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode4C11.greekmelody = he.h.m2_gr_GR_cog.heHE.EisakikoaKyrieTinAkoin.greekname
 meMA.Ode4C11.melody = he.h.m2_gr_GR_cog.heHE.EisakikoaKyrieTinAkoin.name
-meMA.Ode4C11.incipit = "Περιτέμνεσθαι πέπαυται ἀφ’ οὗ Χριστὸς…"
-meMA.Ode4C11.text = "Περιτέμνεσθαι πέπαυται ἀφ’ οὗ Χριστὸς ἑκὼν περιετμήθη, τῶν Ἐθνῶν τὰ πλήθη, σῴζων τῇ χάριτι."
+meMA.Ode4C11.incipit = "Περιτέμνεσθαι πέπαυται, ἀφ’ οὗ Χριστὸς…"
+meMA.Ode4C11.text = "Περιτέμνεσθαι πέπαυται, ἀφ’ οὗ Χριστὸς ἑκὼν περιετμήθη, τῶν Ἐθνῶν τὰ πλήθη σῴζων τῇ χάριτι."
 
 meMA.Ode4C12.ode = miscellanea_gr_GR_cog.misc.Ode4
 meMA.Ode4C12.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode4C12.melody = he.h.m2_gr_GR_cog.heHE.EisakikoaKyrieTinAkoin.name
-meMA.Ode4C12.incipit = "Τήν του μέλλοντος ἄληκτον, ἡ…"
-meMA.Ode4C12.text = "Τήν του μέλλοντος ἄληκτον, ἡ ὀγδόας ζωὴν ἐξεικονίζει, ἐν ᾗ ὁ Δεσπότης, περιετμήθη Χριστός."
+meMA.Ode4C12.incipit = "Τὴν τοῦ μέλλοντος ἄληκτον, ἡ…"
+meMA.Ode4C12.text = "Τὴν τοῦ μέλλοντος ἄληκτον, ἡ ὀγδοὰς ζωὴν ἐξεικονίζει, ἐν ᾗ ὁ Δεσπότης περιετμήθη Χριστός."
 
 meMA.Ode4C21.ode = miscellanea_gr_GR_cog.misc.Ode4
 meMA.Ode4C21.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode4C21.greekmelody = he.h.m2_gr_GR_cog.heHE.EisakikoaKyrieTinAkoin.greekname
 meMA.Ode4C21.melody = he.h.m2_gr_GR_cog.heHE.EisakikoaKyrieTinAkoin.name
 meMA.Ode4C21.incipit = "Καλλωπίζεται ὥσπερ, τῷ τόκῳ Χριστοῦ…"
-meMA.Ode4C21.text = "Καλλωπίζεται ὥσπερ, τῷ τόκῳ Χριστοῦ, ἡ Νύμφη Ἐκκλησία, οὕτω καὶ τῇ μνήμῃ σου Παμμακάριστε."
+meMA.Ode4C21.text = "Καλλωπίζεται ὥσπερ, τῷ τόκῳ Χριστοῦ ἡ Νύμφη Ἐκκλησία, οὕτω καὶ τῇ μνήμῃ σου Παμμακάριστε."
 
 meMA.Ode4C22.ode = miscellanea_gr_GR_cog.misc.Ode4
 meMA.Ode4C22.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -376,7 +376,7 @@ meMA.Ode4C24.ode = miscellanea_gr_GR_cog.misc.Ode4
 meMA.Ode4C24.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode4C24.melody = he.h.m2_gr_GR_cog.heHE.EisakikoaKyrieTinAkoin.name
 meMA.Ode4C24.incipit = "Τῇ Ἐκκλησίᾳ δέδοσαι, παρὰ Θεοῦ…"
-meMA.Ode4C24.text = "Τῇ Ἐκκλησίᾳ δέδοσαι, παρὰ Θεοῦ χαράκωμα, καὶ τεῖχος ὀχυρόν, Βασίλειε παμμακάριστε."
+meMA.Ode4C24.text = "Τῇ Ἐκκλησίᾳ δέδοσαι, παρὰ Θεοῦ χαράκωμα καὶ τεῖχος, ὀχυρὸν Βασίλειε παμμακάριστε."
 
 meMA.Ode4C25.ode = miscellanea_gr_GR_cog.misc.Ode4
 meMA.Ode4C25.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -388,7 +388,7 @@ meMA.Ode4C2T.ode = miscellanea_gr_GR_cog.misc.Ode4
 meMA.Ode4C2T.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode4C2T.melody = he.h.m2_gr_GR_cog.heHE.EisakikoaKyrieTinAkoin.name
 meMA.Ode4C2T.incipit = "Δυσωποῦμέν σε Ἄχραντε, ἡ τὸν…"
-meMA.Ode4C2T.text = "Δυσωποῦμέν σε Ἄχραντε, ἡ τὸν Θεὸν ἀσπόρως συλλαβοῦσα, τοῦ ἀεὶ πρεσβεύειν ὑπὲρ τῶν δούλων σου."
+meMA.Ode4C2T.text = "Δυσωποῦμέν σε Ἄχραντε, ἡ τὸν Θεόν, ἀσπόρως συλλαβοῦσα, τοῦ ἀεὶ πρεσβεύειν ὑπὲρ τῶν δούλων σου."
 
 meMA.Ode5C1H.ode = miscellanea_gr_GR_cog.misc.Ode5
 meMA.Ode5C1H.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -408,32 +408,32 @@ meMA.Ode5C12.ode = miscellanea_gr_GR_cog.misc.Ode5
 meMA.Ode5C12.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode5C12.melody = he.h.m2_gr_GR_cog.heHE.OTouFotosChorigos.name
 meMA.Ode5C12.incipit = "Νυκτὶ ἐξωμοίωται, ὡς τὴν σκιὰν…"
-meMA.Ode5C12.text = "Νυκτὶ ἐξωμοίωται, ὡς τὴν σκιὰν τὴν νομικὴν στέργουσα, τὸν Ἰσραὴλ ἡ γεννησαμένη, ἐξ ἧς ἀπαστράψαν, τὸ φῶς τό τοῦ κόσμου, Χριστὸς πεφανέρωται."
+meMA.Ode5C12.text = "Νυκτὶ ἐξωμοίωται, ὡς τὴν σκιὰν τὴν νομικὴν στέργουσα, τὸν Ἰσραὴλ ἡ γεννησαμένη· ἐξ ἧς ἀπαστράψαν, τὸ φῶς τὸ τοῦ κόσμου, Χριστὸς πεφανέρωται."
 
 meMA.Ode5C21.ode = miscellanea_gr_GR_cog.misc.Ode5
 meMA.Ode5C21.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode5C21.greekmelody = he.h.m2_gr_GR_cog.heHE.OTouFotosChorigos.greekname
 meMA.Ode5C21.melody = he.h.m2_gr_GR_cog.heHE.OTouFotosChorigos.name
 meMA.Ode5C21.incipit = "Ἄγει διπλῆν ἀληθῶς, ἡ Ἐκκλησία…"
-meMA.Ode5C21.text = "Ἄγει διπλῆν ἀληθῶς, ἡ Ἐκκλησία ἑορτὴν σήμερον. Περιτομῆς, ὡς βρέφος Δεσπότου, ὀφθέντος ἐπὶ γῆς, καὶ μνήμης οἰκέτου, σοφοῦ καὶ τρισμάκαρος."
+meMA.Ode5C21.text = "Ἄγει διπλῆν ἀληθῶς, ἡ Ἐκκλησία ἑορτὴν σήμερον· Περιτομῆς, ὡς βρέφος Δεσπότου, ὀφθέντος ἐπὶ γῆς, καὶ μνήμης οἰκέτου, σοφοῦ καὶ τρισμάκαρος."
 
 meMA.Ode5C22.ode = miscellanea_gr_GR_cog.misc.Ode5
 meMA.Ode5C22.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode5C22.melody = he.h.m2_gr_GR_cog.heHE.OTouFotosChorigos.name
 meMA.Ode5C22.incipit = "Τὸ ἀκατάληπτον φῶς, ἀναπαυσάμενον ἐν…"
-meMA.Ode5C22.text = "Τὸ ἀκατάληπτον φῶς, ἀναπαυσάμενον ἐν σοὶ Ὅσιε, φωτιστικὴν λαμπάδα τῷ κόσμῳ, σὲ ἔδειξε Χριστός· διό σου τὴν μνήμην, ὑμνοῦμεν Βασίλειε."
+meMA.Ode5C22.text = "Τὸ ἀκατάληπτον φῶς, ἀναπαυσάμενον ἐν σοὶ ὅσιε, φωτιστικὴν λαμπάδα τῷ κόσμῳ, σὲ ἔδειξε Χριστός· διό σου τὴν μνήμην, ὑμνοῦμεν Βασίλειε."
 
 meMA.Ode5C23.ode = miscellanea_gr_GR_cog.misc.Ode5
 meMA.Ode5C23.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode5C23.melody = he.h.m2_gr_GR_cog.heHE.OTouFotosChorigos.name
 meMA.Ode5C23.incipit = "Οὐ νομοθέτης Μωσῆς, οὐ πρὸ…"
-meMA.Ode5C23.text = "Οὐ νομοθέτης Μωσῆς, οὐ πρὸ τοῦ Νόμου, Ἰωσὴφ γέγονε, τῆς κατὰ σὲ τροφῆς σιτομέτρης· τῆς θείας γὰρ σαρκός, αὐτὸς ἑστιάτωρ, ἐδείχθης Βασίλειε."
+meMA.Ode5C23.text = "Οὐ νομοθέτης Μωσῆς, οὐ πρὸ τοῦ Νόμου Ἰωσὴφ γέγονε, τῆς κατὰ σὲ τροφῆς σιτομέτρης· τῆς θείας γὰρ σαρκός, αὐτὸς ἑστιάτωρ, ἐδείχθης Βασίλειε."
 
 meMA.Ode5C24.ode = miscellanea_gr_GR_cog.misc.Ode5
 meMA.Ode5C24.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode5C24.melody = he.h.m2_gr_GR_cog.heHE.OTouFotosChorigos.name
-meMA.Ode5C24.incipit = "Τήν τοῦ παντὸς ἀμυδρῶς, ἱστορηθεῖσαν…"
-meMA.Ode5C24.text = "Τήν τοῦ παντὸς ἀμυδρῶς, ἱστορηθεῖσαν ἐν Σινᾷ Γένεσιν, τῷ Μωϋσεῖ, αὐτὸς ἑρμηνεύων, ἐκ θείων θησαυρῶν, ἀνέπτυξας πᾶσι, παμμάκαρ Βασίλειε."
+meMA.Ode5C24.incipit = "Τὴν τοῦ παντὸς ἀμυδρῶς, ἱστορηθεῖσαν…"
+meMA.Ode5C24.text = "Τὴν τοῦ παντὸς ἀμυδρῶς, ἱστορηθεῖσαν ἐν Σινᾷ Γένεσιν, τῷ Μωϋσεῖ αὐτὸς ἑρμηνεύων, ἐκ θείων θησαυρῶν, ἀνέπτυξας πᾶσι, παμμάκαρ Βασίλειε."
 
 meMA.Ode5C2T.ode = miscellanea_gr_GR_cog.misc.Ode5
 meMA.Ode5C2T.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -453,13 +453,13 @@ meMA.Ode6C11.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode6C11.greekmelody = he.h.m2_gr_GR_cog.heHE.AvyssosAmartimaton.greekname
 meMA.Ode6C11.melody = he.h.m2_gr_GR_cog.heHE.AvyssosAmartimaton.name
 meMA.Ode6C11.incipit = "Εἴληφε τέλος ὁ Νόμος, ἀφ’…"
-meMA.Ode6C11.text = "Εἴληφε τέλος ὁ Νόμος, ἀφ’ οὗ Χριστὸς νηπιάσας, καὶ πληρωτὴς τοῦ Νόμου δειχθείς, Περιτομὴν κατεδέξατο, καὶ ἔλυσε τὴν του Νόμου κατάραν."
+meMA.Ode6C11.text = "Εἴληφε τέλος ὁ Νόμος, ἀφ’ οὗ Χριστὸς νηπιάσας, καὶ πληρωτὴς τοῦ Νόμου δειχθείς, περιτομὴν κατεδέξατο, καὶ ἔλυσε τὴν τοῦ Νόμου κατάραν."
 
 meMA.Ode6C12.ode = miscellanea_gr_GR_cog.misc.Ode6
 meMA.Ode6C12.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode6C12.melody = he.h.m2_gr_GR_cog.heHE.AvyssosAmartimaton.name
-meMA.Ode6C12.incipit = "Σάββατα Περιτομή τε, τὸ φρύαγμα…"
-meMA.Ode6C12.text = "Σάββατα Περιτομή τε, τὸ φρύαγμα τῶν Ἑβραίων, τοῦ ἐπιφανέντος Χριστοῦ, τῷ νεύματι πέπαυται, καὶ ἔλαμψε τὸ τῆς χάριτος ἔαρ."
+meMA.Ode6C12.incipit = "Σάββατα περιτομή τε, τὸ φρύαγμα…"
+meMA.Ode6C12.text = "Σάββατα περιτομή τε, τὸ φρύαγμα τῶν Ἑβραίων, τοῦ ἐπιφανέντος Χριστοῦ, τῷ νεύματι πέπαυται, καὶ ἔλαμψε τὸ τῆς χάριτος ἔαρ."
 
 meMA.Ode6C21.ode = miscellanea_gr_GR_cog.misc.Ode6
 meMA.Ode6C21.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -472,7 +472,7 @@ meMA.Ode6C22.ode = miscellanea_gr_GR_cog.misc.Ode6
 meMA.Ode6C22.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode6C22.melody = he.h.m2_gr_GR_cog.heHE.AvyssosAmartimaton.name
 meMA.Ode6C22.incipit = "Ἔθρεψας ψυχὰς πεινώσας, τροφῇ τῇ…"
-meMA.Ode6C22.text = "Ἔθρεψας ψυχὰς πεινώσας, τροφῇ τῇ ἐπουρανίῳ· ἄρτος γὰρ Ἀγγέλων ὑπάρχει, ὁ λόγος Βασίλειε· οὗ ἄριστος σιτοδότης ἐγένου."
+meMA.Ode6C22.text = "Ἔθρεψας ψυχὰς πεινώσας, τροφῇ τῇ ἐπουρανίῳ· ἄρτος γὰρ Ἀγγέλων ὑπάρχει, ὁ Λόγος Βασίλειε· οὗ ἄριστος σιτοδότης ἐγένου."
 
 meMA.Ode6C23.ode = miscellanea_gr_GR_cog.misc.Ode6
 meMA.Ode6C23.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -484,7 +484,7 @@ meMA.Ode6C24.ode = miscellanea_gr_GR_cog.misc.Ode6
 meMA.Ode6C24.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode6C24.melody = he.h.m2_gr_GR_cog.heHE.AvyssosAmartimaton.name
 meMA.Ode6C24.incipit = "Ἔσπευσας κόσμου ῥαγῆναι, καὶ Θεῷ…"
-meMA.Ode6C24.text = "Ἔσπευσας κόσμου ῥαγῆναι, καὶ Θεῷ συμβιοτεῦσαι· διὸ τοῖς ἀστάτοις, καὶ ῥευστοῖς, Πάτερ Βασίλειε, τὰ μένοντα ὡς σοφὸς κατεκτήσω."
+meMA.Ode6C24.text = "Ἔσπευσας κόσμου ῥαγῆναι, καὶ Θεῷ συμβιοτεῦσαι· διὸ τοῖς ἀστάτοις καὶ ῥευστοῖς, Πάτερ Βασίλειε, τὰ μένοντα ὡς σοφὸς κατεκτήσω."
 
 meMA.Ode6C2T.ode = miscellanea_gr_GR_cog.misc.Ode6
 meMA.Ode6C2T.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -518,15 +518,15 @@ meMA.Ode7C11.text = "Λαμπρὰ παμφαῆ, τὰ Γενέθλια Χρι
 meMA.Ode7C12.ode = miscellanea_gr_GR_cog.misc.Ode7
 meMA.Ode7C12.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode7C12.melody = he.h.m2_gr_GR_cog.heHE.EikonosChrysis.name
-meMA.Ode7C12.incipit = "Τὸν Νόμον πληρῶν, ὁ του…"
-meMA.Ode7C12.text = "Τὸν Νόμον πληρῶν, ὁ του Νόμου Ποιητὴς τὴν σάρκα σήμερον, ἐθελουσίως περιτέμνεται, περιτομὴν ἐργαζόμενος, τοῦ τῆς ἁμαρτίας χειμῶνος, καὶ κραυγάζειν δωρούμενος· Εὐλογητὸς εἶ ὁ Θεός, ὁ τῶν Πατέρων ἡμῶν."
+meMA.Ode7C12.incipit = "Τὸν Νόμον πληρῶν, ὁ τοῦ…"
+meMA.Ode7C12.text = "Τὸν Νόμον πληρῶν, ὁ τοῦ Νόμου Ποιητὴς τὴν σάρκα σήμερον, ἐθελουσίως περιτέμνεται, περιτομὴν ἐργαζόμενος, τοῦ τῆς ἁμαρτίας χειμῶνος, καὶ κραυγάζειν δωρούμενος· Εὐλογητὸς εἶ ὁ Θεός, ὁ τῶν Πατέρων ἡμῶν."
 
 meMA.Ode7C21.ode = miscellanea_gr_GR_cog.misc.Ode7
 meMA.Ode7C21.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode7C21.greekmelody = he.h.m2_gr_GR_cog.heHE.EikonosChrysis.greekname
 meMA.Ode7C21.melody = he.h.m2_gr_GR_cog.heHE.EikonosChrysis.name
-meMA.Ode7C21.incipit = "Εἰκὼν τοῦ Πατρός, ὁ Υἱός…"
-meMA.Ode7C21.text = "Εἰκὼν τοῦ Πατρός, ὁ Υἱός καὶ τοῦ Υἱοῦ τὸ Πνεῦμα πέφηνε· σὺ δὲ τοῦ Πνεύματος ὦ Βασίλειε, ἀκηλίδωτον ἔσοπτρον, οἶκός τε τῆς ὅλης Τριάδος· μακαρία ἡ μνήμη σου· καὶ οἱ δοξάζοντες αὐτήν, ἀντιδοξάζονται."
+meMA.Ode7C21.incipit = "Εἰκὼν τοῦ Πατρός, ὁ Υἱὸς…"
+meMA.Ode7C21.text = "Εἰκὼν τοῦ Πατρός, ὁ Υἱὸς καὶ τοῦ Υἱοῦ τὸ Πνεῦμα πέφηνε· σὺ δὲ τοῦ Πνεύματος ὦ Βασίλειε, ἀκηλίδωτον ἔσοπτρον, οἶκός τε τῆς ὅλης Τριάδος· μακαρία ἡ μνήμη σου· καὶ οἱ δοξάζοντες αὐτήν, ἀντιδοξάζονται."
 
 meMA.Ode7C22.ode = miscellanea_gr_GR_cog.misc.Ode7
 meMA.Ode7C22.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -543,14 +543,14 @@ meMA.Ode7C23.text = "Ὦ σύμπνοια νοῦ, ἱερά τε ξυνωρ�
 meMA.Ode7C24.ode = miscellanea_gr_GR_cog.misc.Ode7
 meMA.Ode7C24.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode7C24.melody = he.h.m2_gr_GR_cog.heHE.EikonosChrysis.name
-meMA.Ode7C24.incipit = "Πατὴρ ὀρφανῶν, καὶ χηρῶν προασπιστής…"
-meMA.Ode7C24.text = "Πατὴρ ὀρφανῶν, καὶ χηρῶν προασπιστής καὶ πλοῦτος πένησι, τῶν ἀσθενούντων ἡ παράκλησις, καὶ τῶν ἐν πλούτῳ κυβέρνησις, γήρως βακτηρία ἐδείχθης, παιδαγωγία νεότητος, καὶ μοναζόντων ἀρετῆς, κανὼν Βασίλειε."
+meMA.Ode7C24.incipit = "Πατὴρ ὀρφανῶν, καὶ χηρῶν προασπιστὴς…"
+meMA.Ode7C24.text = "Πατὴρ ὀρφανῶν, καὶ χηρῶν προασπιστὴς καὶ πλοῦτος πένησι, τῶν ἀσθενούντων ἡ παράκλησις, καὶ τῶν ἐν πλούτῳ κυβέρνησις, γήρως βακτηρία ἐδείχθης, παιδαγωγία νεότητος, καὶ μοναζόντων ἀρετῆς, κανὼν Βασίλειε."
 
 meMA.Ode7C25.ode = miscellanea_gr_GR_cog.misc.Ode7
 meMA.Ode7C25.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode7C25.melody = he.h.m2_gr_GR_cog.heHE.EikonosChrysis.name
 meMA.Ode7C25.incipit = "Καθάρας τὸν νοῦν, ἰλυώδους μολυσμοῦ…"
-meMA.Ode7C25.text = "Καθάρας τὸν νοῦν, ἰλυώδους μολυσμοῦ παντὸς Βασίλειε, συνδιεσκέψω τά του Πνεύματος, τῷ ποθουμένῳ σοι Πνεύματι· ὅθεν ἀνυμνῶν τὴν Τριάδα, ἐν παῤῥησίᾳ ἐκραύγαζες· Εὐλογητὸς εἶ ὁ Θεός, ὁ τῶν Πατέρων ἡμῶν."
+meMA.Ode7C25.text = "Καθάρας τὸν νοῦν, ἰλυώδους μολυσμοῦ παντὸς Βασίλειε, συνδιεσκέψω τὰ τοῦ Πνεύματος, τῷ ποθουμένῳ σοι Πνεύματι· ὅθεν ἀνυμνῶν τὴν Τριάδα, ἐν παῤῥησίᾳ ἐκραύγαζες· Εὐλογητὸς εἶ ὁ Θεός, ὁ τῶν Πατέρων ἡμῶν."
 
 meMA.Ode7C2T.ode = miscellanea_gr_GR_cog.misc.Ode7
 meMA.Ode7C2T.mode = miscellanea_gr_GR_cog.misc.Mode2
@@ -600,8 +600,8 @@ meMA.Ode8C23.text = "Οἱ τῶν θείων σου λόγων, ἀπολαβ
 meMA.Ode8C24.ode = miscellanea_gr_GR_cog.misc.Ode8
 meMA.Ode8C24.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Ode8C24.melody = he.h.m2_gr_GR_cog.heHE.TonArritoSofia.name
-meMA.Ode8C24.incipit = "Τάς ἀκτῖνας τῶν λόγων, ἐξαπέστειλας…"
-meMA.Ode8C24.text = "Τάς ἀκτῖνας τῶν λόγων, ἐξαπέστειλας Βασίλειε τῷ κόσμῳ, φωταγωγούσας, μίαν σέβειν Τριάδος φύσιν, Εὐλογεῖτε τὰ ἔργα, κραυγάζων, τὸν Κύριον."
+meMA.Ode8C24.incipit = "Τὰς ἀκτῖνας τῶν λόγων, ἐξαπέστειλας…"
+meMA.Ode8C24.text = "Τὰς ἀκτῖνας τῶν λόγων, ἐξαπέστειλας Βασίλειε τῷ κόσμῳ, φωταγωγούσας, μίαν σέβειν Τριάδος φύσιν, Εὐλογεῖτε τὰ ἔργα, κραυγάζων, τὸν Κύριον."
 
 meMA.Ode8C2T.ode = miscellanea_gr_GR_cog.misc.Ode8
 meMA.Ode8C2T.mode = miscellanea_gr_GR_cog.misc.Mode2
