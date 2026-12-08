@@ -26,40 +26,40 @@ meHO.note2 = ""
 meVE.Stichera01.mode = miscellanea_gr_GR_cog.misc.Mode8
 meVE.Stichera01.greekmelody = he.a.m8_gr_GR_cog.heAU.KyrieEiKaiKritirio.greekname
 meVE.Stichera01.melody = he.a.m8_gr_GR_cog.heAU.KyrieEiKaiKritirio.name
-meVE.Stichera01.incipit = "Κύριε, σοὶ τὸν σὸν Προφήτην…"
-meVE.Stichera01.text = "Κύριε, σοὶ τὸν σὸν Προφήτην ἱκέτην, καὶ πρεσβευτὴν προχειρίζομαι, οὗ ταῖς ἱκεσίαις οἰκτίρμον, καὶ ταῖς πρεσβείαις ὡς εὔσπλαγχνος, ἀπεγνωσμένης ψυχῆς, τὰ πταίσματα διάλυσον, οὐσιώδη κεκτημένος, καὶ φυσικὴν ἀγαθότητα."
+meVE.Stichera01.incipit = "Κύριε, σοὶ τὸν σὸν…"
+meVE.Stichera01.text = "Κύριε, σοὶ τὸν σὸν Προφήτην ἱκέτην, καὶ πρεσβευτὴν προχειρίζομαι· οὗ ταῖς ἱκεσίαις οἰκτίρμον, καὶ ταῖς πρεσβείαις ὡς εὔσπλαγχνος, ἀπεγνωσμένης ψυχῆς, τὰ πταίσματα διάλυσον, οὐσιώδη κεκτημένος, καὶ φυσικὴν ἀγαθότητα."
 
 meVE.Stichera02.mode = miscellanea_gr_GR_cog.misc.Mode8
 meVE.Stichera02.melody = he.a.m8_gr_GR_cog.heAU.KyrieEiKaiKritirio.name
-meVE.Stichera02.incipit = "Ῥήματα, τῆς θεοκινήτου σου γλώττης…"
+meVE.Stichera02.incipit = "Ῥήματα, τῆς θεοκινήτου…"
 meVE.Stichera02.text = "Ῥήματα, τῆς θεοκινήτου σου γλώττης, ἐκβεβηκότα θεώμενος, σὲ νῦν μακαρίζω Προφῆτα, τῆς ἀληθείας ἀγάμενος· σὺ γὰρ φωνῇ λιγυρᾷ, τὸν κόσμον περιήχησας, τὴν τοῦ Κυρίου προαγορεύων, παρουσίαν τὴν σωτήριον."
 
 meVE.Stichera03.mode = miscellanea_gr_GR_cog.misc.Mode8
 meVE.Stichera03.melody = he.a.m8_gr_GR_cog.heAU.KyrieEiKaiKritirio.name
-meVE.Stichera03.incipit = "Ἄγγελος, ἀγγελομιμήτῳ σου βίῳ, ἐπὶ…"
-meVE.Stichera03.text = "Ἄγγελος, ἀγγελομιμήτῳ σου βίῳ, ἐπὶ τῆς γῆς ἐχρημάτισας, καὶ προσηγορίαν Ἀγγέλου, παναρμονίως ἐπλούτησας, τὴν καλλονὴν τῆς ψυχῆς, τῷ κάλλει τῷ τοῦ σώματος, καταλλήλως συναρμόσας, Μαλαχία παμμακάριστε."
+meVE.Stichera03.incipit = "Ἄγγελος, ἀγγελομιμήτῳ…"
+meVE.Stichera03.text = "Ἄγγελος, ἀγγελομιμήτῳ σου βίῳ, ἐπὶ τῆς γῆς ἐχρημάτισας· καὶ προσηγορίαν Ἀγγέλου, παναρμονίως ἐπλούτησας, τὴν καλλονὴν τῆς ψυχῆς, τῷ κάλλει τῷ τοῦ σώματος, καταλλήλως συναρμόσας, Μαλαχία παμμακάριστε."
 
 meVE.Stichera04.mode = miscellanea_gr_GR_cog.misc.Mode8
 meVE.Stichera04.greekmelody = he.a.m8_gr_GR_cog.heAU.OTouParadoxou.greekname
 meVE.Stichera04.melody = he.a.m8_gr_GR_cog.heAU.OTouParadoxou.name
-meVE.Stichera04.incipit = "Κορυφουμένην θεώμενος, τὴν τῆς ἀπάτης…"
-meVE.Stichera04.text = "Κορυφουμένην θεώμενος, τὴν τῆς ἀπάτης ἀχλύν, φυγαδεύων ἐμάκρυνας, ἀθλοφόρε Γόρδιε, τὸν Θεὸν προσδεχόμενος, πολλοῖς δὲ πόνοις, ἐγγυμνασάμενος, καὶ ταῖς νηστείαις παιδοτριβούμενος, ὥσπερ αἰσθόμενος, τῆς σαυτοῦ δυνάμεως, ἀγωνιστής, ὥρμησας αὐτόκλητος, πρὸς τὸν ἀντίπαλον."
+meVE.Stichera04.incipit = "Κορυφουμένην θεώμενος…"
+meVE.Stichera04.text = "Κορυφουμένην θεώμενος, τὴν τῆς ἀπάτης ἀχλύν, φυγαδεύων ἐμάκρυνας, ἀθλοφόρε Γόρδιε, τὸν Θεὸν προσδεχόμενος· πολλοῖς δὲ πόνοις ἐγγυμνασάμενος, καὶ ταῖς νηστείαις παιδοτριβούμενος, ὥσπερ αἰσθόμενος, τῆς σαυτοῦ δυνάμεως, ἀγωνιστής, ὥρμησας αὐτόκλητος, πρὸς τὸν ἀντίπαλον."
 
 meVE.Stichera05.mode = miscellanea_gr_GR_cog.misc.Mode8
 meVE.Stichera05.melody = he.a.m8_gr_GR_cog.heAU.OTouParadoxou.name
-meVE.Stichera05.incipit = "Σφόδρα πεποιθὼς κατείληφας, τῶν δυσμενῶν…"
-meVE.Stichera05.text = "Σφόδρα πεποιθὼς κατείληφας, τῶν δυσμενῶν τὴν πληθύν, παναοίδιμε Γόρδιε, παρ’ οὐδὲν ἡγούμενος, τῶν ἀνόμων τὸ θέατρον, καὶ στὰς ἐν μέσῳ, κήρυξ αὐτόμολος, μεγαλοφώνως Χριστὸν ἐκήρυξας, Κτίστην καὶ Κύριον, τῷ Πατρὶ συνάναρχον, καὶ τῷ σεπτῶ, Πνεύματι ὁμότιμον, καὶ συναΐδιον."
+meVE.Stichera05.incipit = "Σφόδρα πεποιθὼς…"
+meVE.Stichera05.text = "Σφόδρα πεποιθὼς κατείληφας, τῶν δυσμενῶν τὴν πληθύν, παναοίδιμε Γόρδιε, παρ’ οὐδὲν ἡγούμενος, τῶν ἀνόμων τὸ θέατρον· καὶ στὰς ἐν μέσῳ, κήρυξ αὐτόμολος, μεγαλοφώνως Χριστὸν ἐκήρυξας, Κτίστην καὶ Κύριον, τῷ Πατρὶ συνάναρχον, καὶ τῷ σεπτῷ, Πνεύματι ὁμότιμον, καὶ συναΐδιον."
 
 meVE.Stichera06.mode = miscellanea_gr_GR_cog.misc.Mode8
 meVE.Stichera06.melody = he.a.m8_gr_GR_cog.heAU.OTouParadoxou.name
-meVE.Stichera06.incipit = "Ξίφει κεφαλὴν τεμνόμενος, ἀπὸ ζωῆς…"
-meVE.Stichera06.text = "Ξίφει κεφαλὴν τεμνόμενος, ἀπὸ ζωῆς εἰς ζωήν, ἐκ θνητῆς εἰς ἀθάνατον, καὶ φθαρτῆς πρὸς ἄφθαρτον, προφανῶς μεταβέβηκας, μὴ ἀναμείνας φύσεως νέκρωσιν, ἀλλ’ αὐθαιρέτως θανεῖν ἑλόμενος. Ὢ τῶν ἀγώνων σου, Ἀθλοφόρε Γόρδιε! δι’ ὧν Χριστόν, Μάρτυς ἐμεγάλυνας, τὸν μόνον εὔσπλαγχνον."
+meVE.Stichera06.incipit = "Ξίφει κεφαλὴν…"
+meVE.Stichera06.text = "Ξίφει κεφαλὴν τεμνόμενος, ἀπὸ ζωῆς εἰς ζωήν, ἐκ θνητῆς εἰς ἀθάνατον, καὶ φθαρτῆς πρὸς ἄφθαρτον, προφανῶς μεταβέβηκας, μὴ ἀναμείνας φύσεως νέκρωσιν, ἀλλ’ αὐθαιρέτως θανεῖν ἑλόμενος. Ὦ τῶν ἀγώνων σου, Ἀθλοφόρε Γόρδιε! δι’ ὧν Χριστόν, Μάρτυς ἐμεγάλυνας, τὸν μόνον εὔσπλαγχνον."
 
 meVE.SticGlory.poet = poets_gr_GR_cog.po.IoannouMonachou
 meVE.SticGlory.mode = miscellanea_gr_GR_cog.misc.Mode4
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "Ὢ τοῦ παραδόξου θαύματος…"
-meVE.SticGlory.text = "Ὢ τοῦ παραδόξου θαύματος! ὁ ἐν Πνεύματι Ἁγίῳ βαπτίζων καὶ πυρί, ἐν Ἰορδάνῃ ἔρχεται βαπτισθῆναι ὑπὸ Ἰωάννου, Θεὸς οὐ γυμνός, οὐδὲ ἄνθρωπος ψιλός, ἀλλ’ ἐν δυσὶ ταῖς φύσεσιν, εἷς ὁ αὐτὸς Υἱὸς μονογενής, ζητῶν μὲν τὸ βάπτισμα, ὡς ἄνθρωπος ἐκ θνητοῦ, αἴρων δὲ ὡς Θεός, τὴν ἁμαρτίαν τοῦ κόσμου, καὶ παρέχων πᾶσι τὸ μέγα ἔλεος."
+meVE.SticGlory.incipit = "Ὢ τοῦ παραδόξου…"
+meVE.SticGlory.text = "Ὢ τοῦ παραδόξου θαύματος! ὁ ἐν Πνεύματι Ἁγίῳ βαπτίζων καὶ πυρί, ἐν Ἰορδάνῃ ἔρχεται βαπτισθῆναι ὑπὸ Ἰωάννου· Θεὸς οὐ γυμνός, οὐδὲ ἄνθρωπος ψιλός, ἀλλ’ ἐν δυσὶ ταῖς φύσεσιν, εἷς ὁ αὐτὸς Υἱὸς μονογενής· ζητῶν μὲν τὸ βάπτισμα, ὡς ἄνθρωπος ἐκ θνητοῦ, αἴρων δὲ ὡς Θεός, τὴν ἁμαρτίαν τοῦ κόσμου, καὶ παρέχων πᾶσι τὸ μέγα ἔλεος."
 
 meVE.Aposticha1.mode = miscellanea_gr_GR_cog.misc.Mode6
 meVE.Aposticha1.greekmelody = he.a.m6_gr_GR_cog.heAU.TriimerosAnestis.greekname
@@ -705,13 +705,13 @@ meMA.Ode6H.text = he.h.m8_gr_GR_cog.heHE.OsTonProfitinErryso.text
 meMA.Kontakion1.mode = miscellanea_gr_GR_cog.misc.Mode3
 meMA.Kontakion1.greekmelody = he.a.m3_gr_GR_cog.heAU.IParthenosSimeron.greekname
 meMA.Kontakion1.melody = he.a.m3_gr_GR_cog.heAU.IParthenosSimeron.name
-meMA.Kontakion1.incipit = "Τῆς σοφίας ἔμπλεως, τῆς ὑπερσόφου…"
+meMA.Kontakion1.incipit = "Τῆς σοφίας ἔμπλεως…"
 meMA.Kontakion1.text = "Τῆς σοφίας ἔμπλεως, τῆς ὑπερσόφου καὶ θείας, Μαλαχία μέγιστε, σὺ πεφυκὼς ὡς Προφήτης, ἄνωθεν αὐτὸν τὸν ὄντα Θεοῦ σοφίαν, ἔδειξας τοῖς πᾶσι κάτω ἀναστραφέντα· διὰ τοῦτό σε τιμῶμεν, τελοῦντες πίστει τὴν θείαν μνήμην σου."
 
 meMA.Kontakion2.mode = miscellanea_gr_GR_cog.misc.Mode6
 meMA.Kontakion2.greekmelody = he.a.m6_gr_GR_cog.heAU.TinEnPresveiais.greekname
 meMA.Kontakion2.melody = he.a.m6_gr_GR_cog.heAU.TinEnPresveiais.name
-meMA.Kontakion2.incipit = "Τὸν ἐν ἀθλήσει ἀήττητον στρατιώτην…"
+meMA.Kontakion2.incipit = "Τὸν ἐν ἀθλήσει…"
 meMA.Kontakion2.text = "Τὸν ἐν ἀθλήσει ἀήττητον στρατιώτην, καὶ ἐν βασάνοις ἀνίκητον στεφανίτην, Γόρδιον πάντες ἀνευφημήσωμεν, τὸν ἐξ Ἑῴας μέγαν, ὄντως ἀστέρα λάμψαντα, τὸ θεῖον ἀγλάϊσμα τῶν Μαρτύρων Χριστοῦ."
 
 meMA.Ode7C1H.ode = miscellanea_gr_GR_cog.misc.Ode7
