@@ -42,40 +42,40 @@ meVE.Stichera03.text = "Ὃν ἠρνήσω κρινόμενον, ἐγειρ�
 meVE.SticGlory.poet = poets_gr_GR_cog.po.Vyzantos
 meVE.SticGlory.mode = miscellanea_gr_GR_cog.misc.Mode6
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "Σήμερον ἡμῖν ἡ κρηπὶς τῆς…"
-meVE.SticGlory.text = "Σήμερον ἡμῖν ἡ κρηπὶς τῆς Ἐκκλησίας, Πέτρος, ἡ πέτρα τῆς πίστεως, προτίθεται τὴν τιμίαν αὐτοῦ Ἅλυσιν, εἰς ψυχικὴν εὐεξίαν. Δεῦτε πάντες ταύτην προσπτυσσόμενοι, ἐν εὐφήμοις ᾠδαῖς, αὐτὸν καταστέψωμεν· Χαίροις ὁ θερμὸς τῆς πίστεως πρόμαχος, ὁ θερμῇ τῇ διανοίᾳ τὸν Χριστὸν ὁμολογήσας, Υἱὸν Θεοῦ ἐν παῤῥησίᾳ πολλῇ. Χαίροις τῆς οἰκουμένης τὸ ἀγαλλίαμα, καὶ τῆς οὐρανῶν Βασιλείας κλειδοῦχε. Χάριν πορίζου τοῖς πόθῳ σε τιμῶσι, καὶ τὴν σὴν σεβάσμιον Ἅλυσιν, προσπτυσσομένοις ἐκ πόθου, ὡς παριστάμενος τῷ θρόνῳ τοῦ Παντάνακτος Θεοῦ, πρεσβείαν ποιούμενος, ὑπὲρ ἡμῶν τῶν ἑπταικότων."
+meVE.SticGlory.incipit = "Σήμερον ἡμῖν…"
+meVE.SticGlory.text = "Σήμερον ἡμῖν ἡ κρηπὶς τῆς Ἐκκλησίας, Πέτρος, ἡ πέτρα τῆς πίστεως, προτίθεται τὴν τιμίαν αὐτοῦ Ἅλυσιν, εἰς ψυχικὴν εὐεξίαν. Δεῦτε πάντες ταύτην προσπτυσσόμενοι, ἐν εὐφήμοις ᾠδαῖς, αὐτὸν καταστέψωμεν· Χαίροις ὁ θερμὸς τῆς Πίστεως πρόμαχος, ὁ θερμῇ τῇ διανοίᾳ τὸν Χριστὸν ὁμολογήσας, καὶ Υἱὸν Θεοῦ ἐν παῤῥησίᾳ πολλῇ. Χαίροις τῆς οἰκουμένης τὸ ἀγαλλίαμα, καὶ τῆς οὐρανῶν Βασιλείας κλειδοῦχε. Χάριν πορίζου τοῖς πόθῳ σε τιμῶσι, καὶ τὴν σὴν σεβάσμιον Ἅλυσιν, προσπτυσσομένοις ἐκ πόθου, ὡς παριστάμενος τῷ θρόνῳ τοῦ Παντάνακτος Θεοῦ, πρεσβείαν ποιούμενος, ὑπὲρ ἡμῶν τῶν ἐπταικότων."
 
 meVE.SticStavrotheotokion.mode = miscellanea_gr_GR_cog.misc.Mode6
 meVE.SticStavrotheotokion.greekmelody = he.a.m6_gr_GR_cog.heAU.TriimerosAnestis.greekname
 meVE.SticStavrotheotokion.melody = he.a.m6_gr_GR_cog.heAU.TriimerosAnestis.name
-meVE.SticStavrotheotokion.incipit = "Ἐν ξύλῳ τὴν ζωὴν ἡμῶν…"
+meVE.SticStavrotheotokion.incipit = "Ἐν ξύλῳ τὴν ζωὴν…"
 meVE.SticStavrotheotokion.text = "Ἐν ξύλῳ τὴν ζωὴν ἡμῶν, ὁρῶσα ἡ πανάμωμος, Θεοτόκος, κρεμαμένην μητρικῶς, ὠδύρετο βοῶσα· Υἱέ μου καὶ Θεέ μου, σῶσον τοὺς πόθῳ ἀνυμνοῦντάς σε."
 
 meVE.Aposticha1.mode = miscellanea_gr_GR_cog.misc.Mode4
 meVE.Aposticha1.greekmelody = he.a.m4_gr_GR_cog.heAU.EdokasSimeiosin.greekname
 meVE.Aposticha1.melody = he.a.m4_gr_GR_cog.heAU.EdokasSimeiosin.name
-meVE.Aposticha1.incipit = "Ἅλυσιν τὴν πάντιμον, ἐν ᾗ…"
-meVE.Aposticha1.text = "Ἅλυσιν τὴν πάντιμον, ἐν ᾗ παθῶν διαλέλυται, τὰ δεσμά, προσκυνήσωμεν· σεπτῶς γὰρ ἡγίασται, δωρεαῖς ἀῤῥήτοις, Πέτρου τοῦ πανσόφου, καὶ παρ’ αὐτοῦ ὡς ἀληθῶς, εἰσδεδεγμένη χάριν ἀέναον, σειρὰς καὶ αὕτη θλίψεων, καθὼς αὐτὸς παραπτώσεων, θεοσδότως συντέμνουσα, τῶν δεινῶν λύσιν δίδωσιν."
+meVE.Aposticha1.incipit = "Ἅλυσιν τὴν πάντιμον…"
+meVE.Aposticha1.text = "Ἅλυσιν τὴν πάντιμον, ἐν ᾗ παθῶν διαλέλυται, τὰ δεσμά, προσκυνήσωμεν· σεπτῶς γὰρ ἡγίασται, δωρεαῖς ἀῤῥήτοις, Πέτρου τοῦ πανσόφου· καὶ παρ’ αὐτοῦ ὡς ἀληθῶς, εἰσδεδεγμένη χάριν ἀέναον, σειρὰς καὶ αὕτη θλίψεων, καθὼς αὐτὸς παραπτώσεων, θεοσδότως συντέμνουσα, τῶν δεινῶν λύσιν δίδωσιν."
 
 meVE.Aposticha2.mode = miscellanea_gr_GR_cog.misc.Mode4
 meVE.Aposticha2.melody = he.a.m4_gr_GR_cog.heAU.EdokasSimeiosin.name
-meVE.Aposticha2.incipit = "Λάμπει σου ἡ Ἅλυσις, ὦ…"
+meVE.Aposticha2.incipit = "Λάμπει σου ἡ Ἅλυσις…"
 meVE.Aposticha2.text = "Λάμπει σου ἡ Ἅλυσις, ὦ Κορυφαῖε ἀοίδιμε, ὡς σειρὰ ἐπουράνιος, δι’ ἧς ἀναγόμεθα ἀπὸ γῆς πρὸς ὕψος, πυλῶν οὐρανίων· καὶ ὡς κλειδούχῳ σοι σοφέ, καὶ ὑπερλάμπρῳ πιστῶς πελάζομεν. Τὰς κλεῖς τῆς βασιλείας οὖν, ἐγχειρισθεὶς ἀξιάγαστε, συμπαθῶς ἡμῖν ἄνοιξον, τὴν σωτήριον εἴσοδον."
 
 meVE.Aposticha3.mode = miscellanea_gr_GR_cog.misc.Mode4
 meVE.Aposticha3.melody = he.a.m4_gr_GR_cog.heAU.EdokasSimeiosin.name
-meVE.Aposticha3.incipit = "Σύμφωνον τὸν αἶνον σου, ἀγγελικαὶ…"
-meVE.Aposticha3.text = "Σύμφωνον τὸν αἶνον σου, ἀγγελικαὶ τάξεις σήμερον, τοῖς βροτοῖς Πέτρε μέλπουσιν. Ἀγγέλου εἰσόδῳ γάρ, τὴν πλευρὰν νυγείς σου, καὶ φρουρᾶς προτρέχων, τὴν ἐν Ἁλύσει συνοχήν, τοῖς σὲ δεσμοῦσι, δεσμὸν ἀπέλιπες· ἡμῖν δὲ ταύτην πάνσοφε, τὴν χαρμονὴν παρεχόμενος, τῶν πταισμάτων τὰ ἄλυτα, διαλύεις ἐγκλήματα."
+meVE.Aposticha3.incipit = "Σύμφωνον τὸν αἶνον…"
+meVE.Aposticha3.text = "Σύμφωνον τὸν αἶνόν σοι, ἀγγελικαὶ τάξεις σήμερον, τοῖς βροτοῖς Πέτρε μέλπουσιν· Ἀγγέλου εἰσόδῳ γάρ, τὴν πλευρὰν νυγείς σου, καὶ φρουρᾶς προτρέχων, τὴν ἐν Ἁλύσει συνοχήν, τοῖς σὲ δεσμοῦσι, δεσμὸν ἀπέλιπες· ἡμῖν δὲ ταύτην πάνσοφε, τὴν χαρμονὴν παρεχόμενος, τῶν πταισμάτων τὰ ἄλυτα, διαλύεις ἐγκλήματα."
 
 meVE.AposGlory.mode = miscellanea_gr_GR_cog.misc.Mode6
 meVE.AposGlory.melody = ""
-meVE.AposGlory.incipit = "Πάλιν ἡμῖν ὁ θερμὸς προστάτης…"
+meVE.AposGlory.incipit = "Πάλιν ἡμῖν ὁ θερμὸς…"
 meVE.AposGlory.text = "Πάλιν ἡμῖν ὁ θερμὸς προστάτης, συναγείρεται πρὸς πνευματικὴν πανδαισίαν, Πέτρος, ἡ πέτρα τῆς Πίστεως, τὴν τιμίαν αὐτοῦ Ἅλυσιν προτιθεὶς ἡμῖν, καθάπερ ὀψώνιον πολυτελές, εἰς νοσημάτων ἰατρεῖον, εἰς θλιβομένων παραμυθίαν, εἰς λιμένα χειμαζομένων. Δεῦτε πάντες ταύτην περιπτυξώμεθα, καὶ τὸν αὐτὸν δοξάσαντα δυσωπήσωμεν. Ταῖς αὐτοῦ ἱκεσίαις Χριστέ, σῶσον τὰς ψυχὰς ἡμῶν."
 
 meVE.AposTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode6
 meVE.AposTheotokion.greekmelody = he.a.m6_gr_GR_cog.heAU.OlinApothemenoi.greekname
 meVE.AposTheotokion.melody = he.a.m6_gr_GR_cog.heAU.OlinApothemenoi.name
-meVE.AposTheotokion.incipit = "Γνώμῃ ὀλισθήσας τε, καὶ δουλωθεὶς…"
+meVE.AposTheotokion.incipit = "Γνώμῃ ὀλισθήσας…"
 meVE.AposTheotokion.text = "Γνώμῃ ὀλισθήσας τε, καὶ δουλωθεὶς τῇ τοῦ πλάνου, ἀπάτῃ Θεόνυμφε, πρὸς τὴν ὑπερθαύμαστον εὐσπλαγχνίαν σου, καὶ θερμὴν δέησιν, Παναγία Κόρη, καταφεύγω ὁ πανάθλιος· δεσμοῦ με λύτρωσαι, τῶν πειρατηρίων καὶ θλίψεων, καὶ σῶσόν με Πανάμωμε, τῶν δαιμονικῶν ἐπιθέσεων· ἵνα σε δοξάζω, καὶ πόθῳ ἀνυμνῶ καὶ προσκυνῶ, καὶ μεγαλύνω σε Δέσποινα, τὴν ἀειμακάριστον."
 
 meVE.AposStavrotheotokion.mode = miscellanea_gr_GR_cog.misc.Mode6
@@ -426,10 +426,10 @@ meMA.Ode6H.text = he.h.m4_gr_GR_cog.heHE.EvoiseProtypon.text
 meMA.Kontakion1.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Kontakion1.greekmelody = he.a.m6_gr_GR_cog.heAU.TinEnPresveiais.greekname
 meMA.Kontakion1.melody = he.a.m6_gr_GR_cog.heAU.TinEnPresveiais.name
-meMA.Kontakion1.incipit = "Τὸν Κορυφαῖον καὶ πρῶτον τῶν…"
-meMA.Kontakion1.text = "Τὸν Κορυφαῖον καὶ πρῶτον τῶν Ἀποστόλων, τῆς ἀληθείας τὸν ἔνθεον ὑποφήτην, Πέτρον τὸν μέγιστον εὐφημήσωμεν, καὶ τὴν αὐτοῦ ἐν πίστει, ἀσπασώμεθα, Ἅλυσιν, πταισμάτων τὴν λύσιν κομιζόμενοι."
+meMA.Kontakion1.incipit = "Τὸν Κορυφαῖον…"
+meMA.Kontakion1.text = "Τὸν Κορυφαῖον καὶ πρῶτον τῶν Ἀποστόλων, τῆς ἀληθείας τὸν ἔνθεον ὑποφήτην, Πέτρον τὸν μέγιστον εὐφημήσωμεν, καὶ τὴν αὐτοῦ ἐν πίστει, ἀσπασώμεθα Ἅλυσιν, πταισμάτων τὴν λύσιν κομιζόμενοι."
 
-meMA.Oikos1.text = "Τὸν εὐκλεῆ καὶ μέγαν Κυρίου Μαθητήν, ἐπαξίως ποία γλῶσσα βροτῶν, ἐγκωμιάσαι δυνήσεται; ὃν γὰρ εὐλόγως ὁ Θεὸς Λόγος ἐμακάρισε, ποῖος νοῦς ἐπαινέσει; ὅμως, ἐπεὶ ὅπερ τις κατὰ δύναμιν κέκτηται, ὀφείλει Χριστῷ προσφέρειν, τοῦτο δὴ καὶ ποιῆσαι πειράσομαι. Ἀλλ’ ὧ φιλέορτοι, εὐσεβῶς τὸν Πρωτόθρονον ᾄσμασι στέψωμεν, πταισμάτων τὴν λύσιν κομιζόμενοι."
+meMA.Oikos1.text = "Τὸν εὐκλεῆ καὶ μέγαν Κυρίου Μαθητήν, ἐπαξίως ποία γλῶσσα βροτῶν, ἐγκωμιάσαι δυνήσεται; ὃν γὰρ εὐλόγως ὁ Θεὸς Λόγος ἐμακάρισε, ποῖος νοῦς ἐπαινέσει; ὅμως, ἐπεὶ ὅπερ τις κατὰ δύναμιν κέκτηται, ὀφείλει Χριστῷ προσφέρειν, τοῦτο δὴ καὶ ποιῆσαι πειράσομαι. Ἀλλ’ ὦ φιλέορτοι, εὐσεβῶς τὸν Πρωτόθρονον ᾄσμασι στέψωμεν, πταισμάτων τὴν λύσιν κομιζόμενοι."
 
 meMA.Ode7C11.ode = miscellanea_gr_GR_cog.misc.Ode7
 meMA.Ode7C11.mode = miscellanea_gr_GR_cog.misc.Mode4
@@ -640,34 +640,34 @@ meMA.Ode9H.text = he.h.m4_gr_GR_cog.heHE.OTokosSouAfthoros.text
 meMA.Exaposteilarion1.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Exaposteilarion1.greekmelody = he.a.m2_gr_GR_cog.heAU.GynaikesAkoutisthite.greekname
 meMA.Exaposteilarion1.melody = he.a.m2_gr_GR_cog.heAU.GynaikesAkoutisthite.name
-meMA.Exaposteilarion1.incipit = "Οὐ σάρξ καὶ αἷμα Πέτρε…"
+meMA.Exaposteilarion1.incipit = "Οὐ σάρξ καὶ αἷμα…"
 meMA.Exaposteilarion1.text = "Οὐ σάρξ καὶ αἷμα Πέτρε σοι, ἀλλ’ ὁ Πατὴρ ἐνέπνευσε, θεολογῆσαι τὸν Χριστόν, Υἱὸν Θεοῦ Πατρὸς ζῶντος· διό σε καὶ μακάριον, αὐτὸς προεμαρτύρατο, καὶ φερωνύμως κέκληκε, Πέτρον ὡς πέτραν ἀῤῥαγῆ, καὶ βάσιν τῆς Ἐκκλησίας."
 
 meMA.ExapTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.ExapTheotokion.melody = he.a.m2_gr_GR_cog.heAU.GynaikesAkoutisthite.name
-meMA.ExapTheotokion.incipit = "Παρθένος παναμώμητος, σὺ ἐγνώσθης καὶ…"
-meMA.ExapTheotokion.text = "Παρθένος παναμώμητος, σὺ ἐγνώσθης καὶ Μήτηρ, ὡς Θεόν τε καὶ ἄνθρωπον, ὑπὲρ φύσιν τεκοῦσα, καὶ σωτηρία γέγονεν, ἡ κυοφορία σου, τοῖς μελῳδοῦσιν ἐκ πόθου. Δόξα πρέπει τιμή τε, καὶ προσκύνησις Τριάδι, τῇ ἀστέκτῳ καὶ θείᾳ."
+meMA.ExapTheotokion.incipit = "Παρθένος παναμώμητος…"
+meMA.ExapTheotokion.text = "Παρθένος παναμώμητος, σὺ ἐγνώσθης καὶ Μήτηρ, ὡς Θεόν τε καὶ ἄνθρωπον, ὑπὲρ φύσιν τεκοῦσα, καὶ σωτηρία γέγονεν, ἡ κυοφορία σου, τοῖς μελῳδοῦσιν ἐκ πόθου· Δόξα πρέπει τιμή τε, καὶ προσκύνησις Τριάδι, τῇ ἀστέκτῳ καὶ θείᾳ."
 
 meMA.Lauds1.mode = miscellanea_gr_GR_cog.misc.Mode6
 meMA.Lauds1.greekmelody = he.a.m6_gr_GR_cog.heAU.TriimerosAnestis.greekname
 meMA.Lauds1.melody = he.a.m6_gr_GR_cog.heAU.TriimerosAnestis.name
-meMA.Lauds1.incipit = "Τοὺς πόνους τοῦ κηρύγματος, τιμῶντές…"
+meMA.Lauds1.incipit = "Τοὺς πόνους…"
 meMA.Lauds1.text = "Τοὺς πόνους τοῦ κηρύγματος, τιμῶντές σου πανεύφημε, Κορυφαῖε, καὶ τὴν Ἅλυσιν πιστῶς, προσκυνοῦντες ὑμνοῦμεν, Χριστὸν τὸν ζωοδότην, τὸν εὐεργέτην τῶν ψυχῶν ἡμῶν."
 
 meMA.Lauds2.mode = miscellanea_gr_GR_cog.misc.Mode6
 meMA.Lauds2.melody = he.a.m6_gr_GR_cog.heAU.TriimerosAnestis.name
-meMA.Lauds2.incipit = "Ὡς ἐκ τῆς ἀθεΐας βυθοῦ…"
+meMA.Lauds2.incipit = "Ὡς ἐκ τῆς ἀθεΐας…"
 meMA.Lauds2.text = "Ὡς ἐκ τῆς ἀθεΐας βυθοῦ, ἀνήγαγες πανεύφημε τῷ ἀγκίστρῳ, τοῦ κηρύγματος βροτούς, καὶ ἡμᾶς ἀθυμίας, ἀνάγαγε πρεσβείαις, Πέτρε ταῖς σαῖς, πόθῳ ὑμνοῦντάς σε."
 
 meMA.Lauds3.mode = miscellanea_gr_GR_cog.misc.Mode6
 meMA.Lauds3.melody = he.a.m6_gr_GR_cog.heAU.TriimerosAnestis.name
-meMA.Lauds3.incipit = "Πρεσβείαις σου ὡς θείαις κλεισί…"
-meMA.Lauds3.text = "Πρεσβείαις σου ὡς θείαις κλεισί, Πανεύφημε εὐτρέπισον οὐρανίους, τὰς εἰσόδους καὶ ἡμῖν, τὰς πύλας διανοίξας, ὡς ἔχων παῤῥησίαν, τοῖς Κορυφαῖόν σε δοξάζουσι."
+meMA.Lauds3.incipit = "Πρεσβείαις σου…"
+meMA.Lauds3.text = "Πρεσβείαις σου ὡς θείαις κλεισί, Πανεύφημε εὐτρέπισον, οὐρανίους, τὰς εἰσόδους καὶ ἡμῖν, τὰς πύλας διανοίξας, ὡς ἔχων παῤῥησίαν, τοῖς Κορυφαῖόν σε δοξάζουσι."
 
 meMA.LaudsGlory.mode = miscellanea_gr_GR_cog.misc.Mode4
 meMA.LaudsGlory.melody = ""
-meMA.LaudsGlory.incipit = "Τῷ τριττῷ τῆς ἐρωτήσεως, τῷ…"
-meMA.LaudsGlory.text = "Τῷ τριττῷ τῆς ἐρωτήσεως, τῷ Πέτρε φιλεῖς με, τὸ τριττὸν τῆς ἀρνήσεως, ὁ Χριστὸς διωρθώσατο, διὸ καὶ πρὸς τὸν κρυφιογνώστην ὁ Σίμων· Κύριε πάντα γινώσκεις, τὰ πάντα ἐπίστασαι, σὺ οἶδας ὅτι φιλῶ σε. Ὅθεν πρὸς αὐτὸν ὁ Σωτήρ· Ποίμαινε τὰ πρόβατά μου, ποίμαινε τὴν ἐκλογάδα μου, ποίμαινε τὰ ἀρνία μου, ἃ ἐν τῷ ἰδίῳ αἵματι περιεποιησάμην εἰς σωτηρίαν. Αὐτὸν ἱκέτευε θεομακάριστε Ἀπόστολε, δωρηθῆναι ἡμῖν τὸ μέγα ἔλεος."
+meMA.LaudsGlory.incipit = me.m06.d29_gr_GR_cog.meVE.SticGlory.incipit
+meMA.LaudsGlory.text = me.m06.d29_gr_GR_cog.meVE.SticGlory.text
 
 meMA.LaudsTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode4
 meMA.LaudsTheotokion.greekmelody = he.a.m4_gr_GR_cog.heAU.OsGennaionEnMartysi.greekname
@@ -686,7 +686,7 @@ meMA.MM.Lauds1123as5678.text = properties_gr_GR_cog.media.key
 meMA.AposGlory.poet = poets_gr_GR_cog.po.Anatoliou
 meMA.AposGlory.mode = miscellanea_gr_GR_cog.misc.Mode4
 meMA.AposGlory.melody = ""
-meMA.AposGlory.incipit = "Ἀξίως εἴληφας ἐκ Θεοῦ τὰ…"
+meMA.AposGlory.incipit = "Ἀξίως εἴληφας…"
 meMA.AposGlory.text = "Ἀξίως εἴληφας ἐκ Θεοῦ τὰ χαρίσματα, σοφὲ Ἀπόστολε, πέτρα τῆς πίστεως· ἀνθ’ ὧν τὸ αἷμά σου τῷ Κτίστῃ, ὡς γλύκιον ἔδεσμα προσήγαγες πανεύφημε, καὶ κλειδοῦχος χάριτι τῶν οὐρανίων πυλῶν, πᾶσιν ἀναδέδειξαι, τοῖς πίστει εὐφημοῦσί σε."
 
 meMA.AposTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode4
@@ -699,7 +699,7 @@ meMA.AposStavrotheotokion.mode = miscellanea_gr_GR_cog.misc.Mode4
 meMA.AposStavrotheotokion.greekmelody = he.a.m4_gr_GR_cog.heAU.EdokasSimeiosin.greekname
 meMA.AposStavrotheotokion.melody = he.a.m4_gr_GR_cog.heAU.EdokasSimeiosin.name
 meMA.AposStavrotheotokion.incipit = oc.m4.d4_gr_GR_cog.ocVE.SticTheotokion.incipit
-meMA.AposStavrotheotokion.text = oc.m4.d4_gr_GR_cog.ocVE.SticTheotokion.text
+meMA.AposStavrotheotokion.text = "Νεκρούμενον βλέπουσα, Χριστὸν ἡ πάναγνος Δέσποινα, καὶ νεκροῦντα τὸν δόλιον, ἠλάλαζε κράζουσα, πικρῶς τῷ ἐκ σπλάγχνων, αὐτῆς προελθόντι, καὶ τὸ μακρόθυμον αὐτοῦ, ἀποθαυμάζουσα κατεπλήττετο· Τέκνον μου ποθεινότατον, μὴ ἐπιλάθῃ τῆς δούλης σου, μὴ βραδύνῃς φιλάνθρωπε, τὸ ἐμὸν καταθύμιον."
 
 meLI.Kontakion1.mode = me.m01.d16_gr_GR_cog.meMA.Kontakion1.mode
 meLI.Kontakion1.greekmelody = me.m01.d16_gr_GR_cog.meMA.Kontakion1.greekmelody
