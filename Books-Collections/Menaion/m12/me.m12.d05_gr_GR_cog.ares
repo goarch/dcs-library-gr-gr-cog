@@ -1,21 +1,21 @@
 A_Resource_Whose_Name = me.m12.d05_gr_GR_cog
 
 meDA.date = "Τῌ Εʹ ΔΕΚΕΜΒΡΙΟΥ" // date, e.g. Τῌ ΙϚʹ ΤΟΥ ΑΥΤΟΥ ΜΗΝΟΣ or July 16
-meDA.commemoration.full = "Μνήμη τοῦ Ὀσiου καὶ Θεοφόρου Πατρὸς ἡμῶν Σάββα τοῦ Ἡγιασμένου" // full title of day
-meDA.commemoration.first = "Μνήμη τοῦ Ὀσiου Σάββα τοῦ Ἡγιασμένου"
-meDA.commemoration.first_short = "Μνήμη τοῦ Ὀσiου Σάββα τοῦ Ἡγιασμένου"
+meDA.commemoration.full = "Μνήμη τοῦ Ὁσίου καὶ Θεοφόρου Πατρὸς ἡμῶν Σάββα τοῦ Ἡγιασμένου" // full title of day
+meDA.commemoration.first = "Μνήμη τοῦ Ὁσίου Σάββα τοῦ Ἡγιασμένου"
+meDA.commemoration.first_short = "Μνήμη τοῦ Ὁσίου Σάββα τοῦ Ἡγιασμένου"
 meDA.commemoration.first_title = titles_gr_GR_cog.ti.SaintM
 meDA.commemoration.first_name = ""
 meDA.commemoration.second_title = ""
 meDA.commemoration.second_name = ""
-meDA.insert1 = "τοῦ Ὀσiου καὶ θεοφόρου Πατρὸς ἡμῶν Σάββα τοῦ Ἡγιασμένου," // for use in petitions and dismissal
+meDA.insert1 = "τοῦ Ὁσίου καὶ θεοφόρου Πατρὸς ἡμῶν Σάββα τοῦ Ἡγιασμένου," // for use in petitions and dismissal
 meDA.insert2 = "οὗ καὶ τὴν μνήμην ἐπιτελοῦμεν·" // for use in petitions and dismissal
 meDA.note = ""
 meDA.pdfcoverdate = "τῆς 5ης Δεκεμβρίου,"
 meDA.pdfdatebefore = "τῆς 4ης Δεκεμβρίου"
 meDA.pdfheaderdate = "τῆς 5ης Δεκεμβρίου"
 meDA.fordate = "διὰ τὴν 5ην Δεκεμβρίου"
-meLE.commemoration1 = "Μνήμη τοῦ Ὀσiου καὶ Θεοφόρου Πατρὸς ἡμῶν Σάββα τοῦ Ἡγιασμένου."
+meLE.commemoration1 = "Μνήμη τοῦ Ὁσίου καὶ Θεοφόρου Πατρὸς ἡμῶν Σάββα τοῦ Ἡγιασμένου."
 meLE.commemoration2 = ""
 meHO.number = ""
 meHO.rank = ""
