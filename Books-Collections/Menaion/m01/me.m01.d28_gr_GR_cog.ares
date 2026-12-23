@@ -26,28 +26,28 @@ meHO.note2 = ""
 meVE.Stichera01.mode = miscellanea_gr_GR_cog.misc.Mode1
 meVE.Stichera01.greekmelody = he.a.m1_gr_GR_cog.heAU.TonOuranionTagmaton.greekname
 meVE.Stichera01.melody = he.a.m1_gr_GR_cog.heAU.TonOuranionTagmaton.name
-meVE.Stichera01.incipit = "Τοῦ Παραδείσου τὰ κάλλη κατοπτρισάμενος…"
+meVE.Stichera01.incipit = "Τοῦ Παραδείσου…"
 meVE.Stichera01.text = "Τοῦ Παραδείσου τὰ κάλλη κατοπτρισάμενος, καὶ δαψιλῶς τρυφήσας, ἀκηράτους λειμῶνας, ἐξήνθησας τῷ κόσμῳ, γνῶσιν Θεοῦ· ἧς μετέχοντες Ὅσιε, πνευματικῇ διαθέσει τῇ τῶν ψυχῶν, ἀναθάλλομεν ἐν πνεύματι."
 
 meVE.Stichera02.mode = miscellanea_gr_GR_cog.misc.Mode1
 meVE.Stichera02.melody = he.a.m1_gr_GR_cog.heAU.TonOuranionTagmaton.name
-meVE.Stichera02.incipit = "Τὴν τοῦ Κριτοῦ παρουσίαν ἱστορησάμενος…"
+meVE.Stichera02.incipit = "Τὴν τοῦ Κριτοῦ…"
 meVE.Stichera02.text = "Τὴν τοῦ Κριτοῦ παρουσίαν ἱστορησάμενος, τοῖς τῶν δακρύων ῥείθροις, τῶν ψυχῶν τὰς λαμπάδας, ἀνάπτειν ἐκδιδάσκεις, πᾶσι βοῶν, τοῦ Νυμφίου τὴν ἔλευσιν· Περιβαλώμεθα πάντες στολὴν λαμπράν, ὑπαντῆσαι τῷ Νυμφίῳ Χριστῷ."
 
 meVE.Stichera03.mode = miscellanea_gr_GR_cog.misc.Mode1
 meVE.Stichera03.melody = he.a.m1_gr_GR_cog.heAU.TonOuranionTagmaton.name
-meVE.Stichera03.incipit = "Τῇ ἐγκρατείᾳ τὸ σῶμα περιφραξάμενος…"
-meVE.Stichera03.text = "Τῇ ἐγκρατείᾳ τὸ σῶμα περιφραξάμενος, τὰς τῶν παθῶν κινήσεις, ἀπενέκρωσας Πάτερ, εὐχαῖς καὶ ἀγρυπνίαις· ὅθεν ἐν σοί, ἡ τοῦ Πνεύματος δύναμις, ἐπισκιάσασα ἔδειξε νοητόν, σὲ φωστήρα καὶ παγκόσμιον."
+meVE.Stichera03.incipit = "Τῇ ἐγκρατείᾳ…"
+meVE.Stichera03.text = "Τῇ ἐγκρατείᾳ τὸ σῶμα περιφραξάμενος, τὰς τῶν παθῶν κινήσεις, ἀπενέκρωσας Πάτερ, εὐχαῖς καὶ ἀγρυπνίαις· ὅθεν ἐν σοί, ἡ τοῦ Πνεύματος δύναμις, ἐπισκιάσασα ἔδειξε νοητόν, σὲ φωστῆρα καὶ παγκόσμιον."
 
 meVE.SticGlory.poet = poets_gr_GR_cog.po.Anatoliou
 meVE.SticGlory.mode = miscellanea_gr_GR_cog.misc.Mode6
 meVE.SticGlory.melody = ""
-meVE.SticGlory.incipit = "Ἐμφρόνως τῶν ὀχληρῶν τοῦ βίου…"
+meVE.SticGlory.incipit = "Ἐμφρόνως τῶν ὀχληρῶν…"
 meVE.SticGlory.text = "Ἐμφρόνως τῶν ὀχληρῶν τοῦ βίου ἐπαναστάς, Ἐφραὶμ ἀοίδιμε, φιλησυχίᾳ τὴν ἔρημον κατέλαβες· καὶ δι’ αὐτῆς πρὸς Θεὸν πρακτικῶς ἀναγόμενος, τῷ κόσμῳ ἔλαμψας φωστήρ, καὶ ῥήματα ζωῆς τοῖς ἀνθρώποις ἐπήγασας· διὸ μὴ παύσῃ ἐν ταῖς εὐχαῖς σου στηρίζων ἡμᾶς, ἐκ βλάβης τοῦ ἀλλοτρίου, ῥυσθῆναι τὰς ψυχὰς ἡμῶν, Ὅσιε Πάτερ."
 
 meVE.SticTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode6
 meVE.SticTheotokion.melody = ""
-meVE.SticTheotokion.incipit = "Θεὸν ἐκ σοῦ σαρκωθέντα ἔγνωμεν…"
+meVE.SticTheotokion.incipit = "Θεὸν ἐκ σοῦ σαρκωθέντα…"
 meVE.SticTheotokion.text = "Θεὸν ἐκ σοῦ σαρκωθέντα ἔγνωμεν, Θεοτόκε Παρθένε· αὐτὸν ἱκέτευε, σωθῆναι τὰς ψυχὰς ἡμῶν."
 
 meVE.SticStavrotheotokion.mode = miscellanea_gr_GR_cog.misc.Mode6
@@ -59,8 +59,8 @@ meVE.SticStavrotheotokion.text = oc.m6.d4_gr_GR_cog.ocVE.AposTheotokion.text
 meVE.AposGlory.poet = poets_gr_GR_cog.po.Anatoliou
 meVE.AposGlory.mode = miscellanea_gr_GR_cog.misc.Mode4
 meVE.AposGlory.melody = ""
-meVE.AposGlory.incipit = "Προφητικῶς καταβρέχων τὴν στρωμνὴν τοῖς…"
-meVE.AposGlory.text = "Προφητικῶς καταβρέχων τὴν στρωμνὴν τοῖς δάκρυσι, καὶ μελέτην βίου ποιούμενος τὴν μετάνοιαν, τῆς κρίσεως τὸν φόβον ἔργοις ἡμῖν, καὶ διὰ λόγων ὑπέδειξας. Διὸ τὴν σὴν τιμῶμεν ἅπαντες, συνελθόντες Παμμάκαρ μνήμην, παραδόξων πραγμάτων αὐτουργέ, Ἐφραὶμ ἀοίδιμε· καὶ νῦν δυσωποῦμέν σε· Πρέσβευε Χριστῷ τῷ Θεῷ, ὑπὲρ τῶν ψυχῶν ἡμῶν."
+meVE.AposGlory.incipit = "Προφητικῶς καταβρέχων…"
+meVE.AposGlory.text = "Προφητικῶς καταβρέχων τὴν στρωμνὴν τοῖς δάκρυσι, καὶ μελέτην βίου ποιούμενος τὴν μετάνοιαν, τῆς κρίσεως τὸν φόβον ἔργοις ἡμῖν, καὶ διὰ λόγων ὑπέδειξας. Διὸ τὴν σὴν τιμῶμεν ἅπαντες, συνελθόντες παμμάκαρ μνήμην, παραδόξων πραγμάτων αὐτουργέ, Ἐφραὶμ ἀοίδιμε· καὶ νῦν δυσωποῦμέν σε· Πρέσβευε Χριστῷ τῷ Θεῷ, ὑπὲρ τῶν ψυχῶν ἡμῶν."
 
 meVE.AposTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode4
 meVE.AposTheotokion.greekmelody = he.a.m4_gr_GR_cog.heAU.OsGennaionEnMartysi.greekname
@@ -251,9 +251,9 @@ meMA.Kontakion1.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.Kontakion1.greekmelody = he.a.m2_gr_GR_cog.heAU.TaAnoZiton.greekname
 meMA.Kontakion1.melody = he.a.m2_gr_GR_cog.heAU.TaAnoZiton.name
 meMA.Kontakion1.incipit = "Τὴν ὥραν ἀεί…"
-meMA.Kontakion1.text = "Τὴν ὥραν ἀεί, προβλέπων τῆς ἐτάσεως, ἐθρήνεις πικρῶς, Ἐφραὶμ ὡς φιλήσυχος· πρακτικὸς δὲ γέγονας, ἐν τοῖς ἔργοις διδάσκαλος Ὅσιε. Ὅθεν Πάτερ παγκόσμιε, ῥαθύμους ἐγείρεις πρὸς μετάνοιαν."
+meMA.Kontakion1.text = "Τὴν ὥραν ἀεί, προβλέπων τῆς ἐτάσεως, ἐθρήνεις πικρῶς, Ἐφραὶμ ὡς φιλήσυχος· πρακτικὸς δὲ γέγονας, ἐν τοῖς ἔργοις διδάσκαλος Ὅσιε. Ὅθεν Πάτερ παγκόσμιε, ῥᾳθύμους ἐγείρεις πρὸς μετάνοιαν."
 
-meMA.Oikos1.text = "Ἰχνηλατεῖν βουλόμενος, Πάτερ, τοῦ Προδρόμου ταῖς τρίβοις, ἐκ τοῦ κόσμου μόνος αὐτὸς ἀπάρας, εἰς ἔρημον κατῴκησας. Βλέπων σε οὖν οὕτω βιοῦντα ὁ ἐχθρὸς τὸν δίκαιον, γύναιον πάνυ ἀναιδὲς κατὰ σοῦ διεγείρει, οἰόμενος διὰ τοῦ ἀρχαίου ὅπλου τὴν σὴν ἀνδρείαν καταβαλεῖν, καὶ τὴν ἁγνείαν μολύνειν σου, ἵνα μὴ ἐν τοῖς λόγοις καὶ ἔργοις σου ῥαθύμους ἐγείρῃς πρὸς μετάνοιαν."
+meMA.Oikos1.text = "Ἰχνηλατεῖν βουλόμενος, Πάτερ, τοῦ Προδρόμου ταῖς τρίβοις, ἐκ τοῦ κόσμου μόνος αὐτὸς ἀπάρας, εἰς ἔρημον κατῴκησας. Βλέπων σε οὖν οὕτω βιοῦντα ὁ ἐχθρὸς τὸν δίκαιον, γύναιον πάνυ ἀναιδὲς κατὰ σοῦ διεγείρει, οἰόμενος διὰ τοῦ ἀρχαίου ὅπλου τὴν σὴν ἀνδρείαν καταβαλεῖν, καὶ τὴν ἁγνείαν μολύνειν σου, ἵνα μὴ ἐν τοῖς λόγοις καὶ ἔργοις σου ῥᾳθύμους ἐγείρῃς πρὸς μετάνοιαν."
 
 meMA.Ode7C11.ode = miscellanea_gr_GR_cog.misc.Ode7
 meMA.Ode7C11.mode = miscellanea_gr_GR_cog.misc.Mode6
@@ -336,18 +336,18 @@ meMA.Exaposteilarion1.mode = miscellanea_gr_GR_cog.misc.Mode3
 meMA.Exaposteilarion1.greekmelody = he.a.m3_gr_GR_cog.heAU.OOuranonToisAstrois.greekname
 meMA.Exaposteilarion1.melody = he.a.m3_gr_GR_cog.heAU.OOuranonToisAstrois.name
 meMA.Exaposteilarion1.incipit = "Ὡς ποταμὸς ὑπάρχεις…"
-meMA.Exaposteilarion1.text = "Ὡς ποταμὸς ὑπάρχεις, ῥεῖθρα χρυσόῤῥυτα βρύων, καὶ τοὺς λαοὺς διεγείρων, τῆς μετανοίας πρὸς τρίβον, Χριστὸν ἱκέτευε Πάτερ, Ἐφραὶμ σωθῆναι τὸν κόσμον."
+meMA.Exaposteilarion1.text = "Ὡς ποταμὸς ὑπάρχεις, ῥεῖθρα χρυσόῤῥυτα βρύων, καὶ τοὺς λαοὺς διεγείρων, τῆς μετανοίας πρὸς τρίβον. Χριστὸν ἱκέτευε Πάτερ, Ἐφραὶμ σωθῆναι τὸν κόσμον."
 
 meMA.ExapTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode3
 meMA.ExapTheotokion.melody = he.a.m3_gr_GR_cog.heAU.OOuranonToisAstrois.name
-meMA.ExapTheotokion.incipit = "Ἐλπὶς τῶν ἀπηλπισμένων, καταφυγὴ Χριστιανῶν…"
+meMA.ExapTheotokion.incipit = "Ἐλπὶς τῶν ἀπηλπισμένων…"
 meMA.ExapTheotokion.text = "Ἐλπὶς τῶν ἀπηλπισμένων, καταφυγὴ Χριστιανῶν, πανύμνητε Θεοτόκε, τῶν θλιβομένων ἡ χαρά, ἐκ πάσης θλίψεως ῥῦσαι, τοὺς ἀναξίους σου δούλους."
 
 meMA.AposGlory.poet = poets_gr_GR_cog.po.Kyprianou
 meMA.AposGlory.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.AposGlory.melody = ""
 meMA.AposGlory.incipit = "Ὥσπερ φοίνιξ δαυϊτικῶς…"
-meMA.AposGlory.text = "Ὥσπερ φοίνιξ δαυϊτικῶς ἐξανθήσας Ὅσιε Πάτερ, τὰς γλώσσας τῶν βλασφήμων ἐξέκοψας, ἐν τῇ μαχαίρᾳ τῶν λόγων σου Ἐφραίμ· τὰς ἀβύσσους τῶν παθῶν ἐξήρανας δι’ ἐγκρατείας· ὄργανον ἀνεδείχθης τοῦ Ἁγίου Πνεύματος, τοῦ Σταυροῦ τὸ ὅπλον ἀναλαβών, Χριστὸν ἀπαύστως δυσώπει ὑπὲρ ἡμῶν, τῶν ἐπιτελούντων τὴν πανέορτον μνήμην σου."
+meMA.AposGlory.text = "Ὥσπερ φοίνιξ δαυϊτικῶς ἐξανθήσας, Ὅσιε Πάτερ, τὰς γλώσσας τῶν βλασφήμων ἐξέκοψας, ἐν τῇ μαχαίρᾳ τῶν λόγων σου Ἐφραίμ· τὰς ἀβύσσους τῶν παθῶν, ἐξήρανας δι’ ἐγκρατείας· ὄργανον ἀνεδείχθης τοῦ Ἁγίου Πνεύματος, τοῦ Σταυροῦ τὸ ὅπλον ἀναλαβών. Χριστὸν ἀπαύστως δυσώπει ὑπὲρ ἡμῶν, τῶν ἐπιτελούντων τὴν πανέορτον μνήμην σου."
 
 meMA.AposTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.AposTheotokion.greekmelody = he.a.m2_gr_GR_cog.heAU.OteEkTouXylou.greekname

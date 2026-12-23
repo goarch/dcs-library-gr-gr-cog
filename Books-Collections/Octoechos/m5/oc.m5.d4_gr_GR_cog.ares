@@ -59,7 +59,7 @@ ocVE.AposTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode5
 ocVE.AposTheotokion.greekmelody = he.a.m5_gr_GR_cog.heAU.ChairoisAskitikon.greekname
 ocVE.AposTheotokion.melody = he.a.m5_gr_GR_cog.heAU.ChairoisAskitikon.name
 ocVE.AposTheotokion.incipit = "Στᾶσα ἐπὶ Σταυροῦ Ἰησοῦ, ἡ…"
-ocVE.AposTheotokion.text = "Στᾶσα ἐπὶ Σταυροῦ Ἰησοῦ, ἡ σὲ τεκοῦσα, θρηνῳδοῦσα ὠδύρετο, βοῶσα· οὐ φέρω Τέκνον, προσηλωμένον ὁρᾷν, ἐπὶ ξύλου ὅν περ ἀπεκύησα· ἐγὼ γὰρ διέφυγον, τὰς ὠδῖνας ὡς ἄνανδρος, καὶ πῶς ἀρτίως, τῇ ὀδύνῃ συνέχομαι, καὶ σπαράττομαι, τὴν καρδίαν ἡ ἄμεμπτος; ἄρτι γὰρ ἐκπεπλήρωται, τὸ ῥῆμα ὃ εἴρηκεν, ὁ Συμεὼν τῇ καρδίᾳ, ἐμῇ ῥομφαίαν ἐλεύσεσθαι, ἀλλ’ ὦ νῦν Υἱέ μου, ἐξανάστηθι καὶ σῶσον, τοὺς ἀνυμνοῦντάς σε."
+ocVE.AposTheotokion.text = "Στᾶσα ἐπὶ Σταυροῦ Ἰησοῦ, ἡ σὲ τεκοῦσα, θρηνῳδοῦσα ὠδύρετο, βοῶσα· Οὐ φέρω τέκνον, προσηλωμένον ὁρᾷν, ἐπὶ ξύλου ὅν περ ἀπεκύησα· ἐγὼ γὰρ διέφυγον, τὰς ὠδῖνας ὡς ἄνανδρος· καὶ πῶς ἀρτίως, τῇ ὀδύνῃ συνέχομαι, καὶ σπαράττομαι, τὴν καρδίαν ἡ ἄμεμπτος; ἄρτι γὰρ ἐκπεπλήρωται, τὸ ῥῆμα ὃ εἴρηκεν, ὁ Συμεὼν ὡς ῥομφαία, ψυχὴν ἐμὴν διελεύσεται. Ἀλλ’ ὦ νῦν Υἱέ μου, ἐξανάστηθι καὶ σῶσον, τοὺς ἀνυμνοῦντάς σε."
 
 ocVE.ApolTheotokionVM.mode = miscellanea_gr_GR_cog.misc.Mode5
 ocVE.ApolTheotokionVM.greekmelody = he.a.m5_gr_GR_cog.heAU.TonSynanarchonLogon.greekname

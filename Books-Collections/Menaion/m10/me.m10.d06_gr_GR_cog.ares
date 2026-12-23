@@ -370,8 +370,8 @@ meMA.Exaposteilarion2.text = "Χριστὸς ὁ μέγας Ἥλιος, ἀκ
 
 meMA.ExapTheotokion.mode = miscellanea_gr_GR_cog.misc.Mode2
 meMA.ExapTheotokion.melody = he.a.m2_gr_GR_cog.heAU.GynaikesAkoutisthite.name
-meMA.ExapTheotokion.incipit = "Πανάμωμε Μητρόθεε…"
-meMA.ExapTheotokion.text = "Πανάμωμε Μητρόθεε, τὸ μέγα περιήχημα, τῶν Ἀποστόλων Μαρτύρων, καὶ Προφητῶν καὶ Ὁσίων, τὸν σὸν Υἱὸν καὶ Κύριον, ἱλέωσαι τοῖς δούλοις σου, ἡμῖν Θεογεννήτρια, ὅταν καθίσῃ τοῦ κρῖναι, τὰ κατ ἀξίαν ἑκάστῳ."
+meMA.ExapTheotokion.incipit = me.m01.d22_gr_GR_cog.meMA.ExapTheotokion.incipit 
+meMA.ExapTheotokion.text = me.m01.d22_gr_GR_cog.meMA.ExapTheotokion.text 
 
 meMA.Lauds1.poet = poets_gr_GR_cog.po.Anatoliou
 meMA.Lauds1.mode = miscellanea_gr_GR_cog.misc.Mode2
